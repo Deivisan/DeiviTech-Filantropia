@@ -8,454 +8,78 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         * { scroll-behavior: smooth; }
-
-        .hero-gradient {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 30%, #065f46 70%, #047857 100%);
-        }
-
-        .glass-card {
-            background: rgba(255,255,255,0.05);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .glass-card:hover {
-            background: rgba(255,255,255,0.1);
-            border-color: rgba(16,185,129,0.4);
-            transform: translateY(-4px);
-        }
-
-        .gradient-text {
-            background: linear-gradient(45deg, #34d399, #10b981, #6ee7b7);
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .project-card {
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .project-card:hover { transform: translateY(-6px); }
-
-        .project-banner {
-            position: relative;
-            height: 180px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
-
-        .project-banner::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
-        }
-
-        .project-overlay {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            z-index: 2;
-        }
-
-        .project-card:hover .project-overlay { opacity: 1; }
-
-        .service-card {
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .service-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 40px -12px rgba(0,0,0,0.25);
-        }
-
-        .cross-icon {
-            background: linear-gradient(135deg, #fbbf24, #f59e0b);
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .section-divider {
-            width: 80px;
-            height: 4px;
-            background: linear-gradient(90deg, #10b981, #34d399);
-            margin: 0 auto;
-            border-radius: 2px;
-        }
-
-        .faith-border { border-left: 4px solid #fbbf24; }
+        body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
+        .hero-gradient { background: linear-gradient(135deg, #0b1220 0%, #122844 35%, #05401f 75%, #075a29 100%); }
+        .glass-card { background: rgba(15,23,42,0.6); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.08); }
+        .glass-card:hover { background: rgba(15,23,42,0.75); border-color: rgba(16,185,129,0.35); transform: translateY(-4px); }
+        .gradient-text { background: linear-gradient(90deg, #34d399, #10b981); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .section-title { color: #e5e7eb; }
+        .section-body { color: #cbd5e1; }
+        .section-muted { color: #94a3b8; }
+        .service-card { transition: all 0.3s ease; position: relative; overflow: hidden; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px -12px rgba(0,0,0,0.35); }
+        .section-divider { width: 72px; height: 3px; background: linear-gradient(90deg, #10b981, #34d399); margin: 0 auto; border-radius: 2px; }
+        .badge { background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); color: #6ee7b7; }
+        .btn-primary { background: linear-gradient(135deg, #10b981, #059669); transition: all 0.3s ease; }
+        .btn-primary:hover { background: linear-gradient(135deg, #34d399, #10b981); }
     </style>
 </head>
-<body class="bg-gray-950 text-white font-sans antialiased">
-
-<!-- NAV -->
-<nav class="fixed w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800/50">
+<body class="bg-gray-950 text-white antialiased">
+<nav class="fixed w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800/40">
     <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="index.html" class="text-2xl font-bold tracking-tight">
-            <span class="text-white">Filantropia</span>
-            <span class="gradient-text">DeiviTech</span>
-        </a>
+        <a href="index.html" class="text-2xl font-bold tracking-tight text-white">Filantropia <span class="gradient-text">DeiviTech</span></a>
         <div class="hidden md:flex space-x-6 text-sm font-medium">
-            <a href="index.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Início</a>
+            <a href="index.html" class="section-body hover:text-green-400 pb-1">Início</a>
             <a href="projetos.html" class="text-green-400 border-b-2 border-green-400 pb-1">Projetos</a>
-            <a href="tutoriais.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Tutoriais</a>
-            <a href="parcerias.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Parcerias</a>
-            <a href="comunidade.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Comunidade</a>
+            <a href="tutoriais.html" class="section-body hover:text-green-400 pb-1">Tutoriais</a>
+            <a href="parcerias.html" class="section-body hover:text-green-400 pb-1">Parcerias</a>
+            <a href="comunidade.html" class="section-body hover:text-green-400 pb-1">Comunidade</a>
         </div>
-        <a href="https://wa.me/5575981231019?text=Olá! Vim pelo site Filantropia DeiviTech 🙏" target="_blank"
-           class="bg-green-600 hover:bg-green-500 text-white px-5 py-2 rounded-full text-sm font-bold transition-all flex items-center gap-2">
-            <i class="fab fa-whatsapp"></i><span class="hidden sm:inline">Fale Conosco</span>
-        </a>
+        <a href="https://wa.me/5575981231019?text=Olá! Vim pelo site Filantropia DeiviTech 🙏" target="_blank" class="btn-primary text-white px-5 py-2 rounded-full text-sm font-bold inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i><span class="hidden sm:inline">Fale Conosco</span></a>
     </div>
 </nav>
-
-<!-- HERO -->
 <section class="hero-gradient min-h-screen flex items-center pt-20">
     <div class="container mx-auto px-6 relative z-10">
         <div class="text-center">
-            <div class="inline-flex items-center gap-2 bg-green-900/40 text-green-300 px-4 py-2 rounded-full text-sm mb-6 border border-green-700/30">
-                <i class="fas fa-code"></i> Código Aberto • Conhecimento Livre
-            </div>
-            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
-                <span class="text-white">Projetos</span>
-                <span class="gradient-text">Open Source</span>
-            </h1>
-            <p class="text-xl text-gray-300 mb-4 max-w-3xl mx-auto">
-                "A cada projeto compartilhado, uma semente plantada no mundo."
-            </p>
-            <p class="text-lg text-gray-400 mb-10 max-w-2xl mx-auto">
-                Todos os meus repositórios públicos estão disponíveis gratuitamente para estudo, uso e contribuição.
-                Se você precisa de ajuda técnica, quer colaborar ou é uma ONG buscando soluções —
-                <strong class="text-green-400">entre em contato</strong>.
-            </p>
+            <div class="badge inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6"><i class="fas fa-code"></i> Código Aberto • Conhecimento Livre</div>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-white">Projetos <span class="gradient-text">Open Source</span></h1>
+            <p class="text-xl section-body mb-4 max-w-3xl mx-auto">Cada projeto compartilhado é uma semente para o aprendizado.</p>
+            <p class="text-lg section-muted mb-10 max-w-2xl mx-auto">Todos os repositórios estão disponíveis gratuitamente. Se você precisa de ajuda técnica quer colaborar ou é uma ONG buscando soluções — <span class="text-green-400 font-semibold">entre em contato</span>.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="https://wa.me/5575981231019?text=Olá! Vi os projetos open source e preciso de ajuda! 🙏" target="_blank"
-                   class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 px-8 py-4 rounded-full font-bold hover:from-yellow-400 hover:to-yellow-500 transition-all transform hover:scale-105 flex items-center justify-center gap-2">
-                    <i class="fas fa-hands-helping"></i> Preciso de Ajuda
-                </a>
-                <a href="https://github.com/deivisan" target="_blank"
-                   class="glass-card text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition-all transform hover:scale-105 flex items-center justify-center gap-2">
-                    <i class="fab fa-github"></i> Ver Todos os Repositórios
-                </a>
+                <a href="https://wa.me/5575981231019?text=Olá! Vi os projetos open source e preciso de ajuda! 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold inline-flex items-center justify-center gap-2"><i class="fas fa-hands-helping"></i> Preciso de Ajuda</a>
+                <a href="https://github.com/deivisan" target="_blank" class="glass-card text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fab fa-github"></i> Ver Repositórios</a>
             </div>
         </div>
     </div>
 </section>
-
-<!-- PROJECTS GRID -->
 <section class="py-20">
     <div class="container mx-auto px-6">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-
-            <!-- DeiviTech Formatação -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-blue-600 to-purple-700">
-                    <i class="fas fa-desktop text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Demonstração</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">🖥️ DeiviTech Formatação</h3>
-                    <p class="text-gray-400 mb-4">Site completo para negócio de formatação com carrinho inteligente, análise IA e sistema de combos.</p>
-                    <div class="bg-green-900/30 p-4 rounded-lg mb-4">
-                        <h4 class="font-bold mb-2 text-green-300">O que você aprende:</h4>
-                        <ul class="text-sm space-y-1 text-gray-300">
-                            <li>✅ HTML5, CSS3 e JavaScript avançado</li>
-                            <li>✅ Sistema de carrinho dinâmico</li>
-                            <li>✅ Integração com WhatsApp API</li>
-                            <li>✅ Design responsivo moderno</li>
-                        </ul>
-                    </div>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/DeiviTech-Formatacao/" target="_blank" class="flex-1 bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Demo
-                        </a>
-                        <a href="https://github.com/deivisan/DeiviTech-Formatacao" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Automation Scripts -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-purple-600 to-pink-700">
-                    <i class="fas fa-robot text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Repositório</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">🤖 Scripts de Automação Python</h3>
-                    <p class="text-gray-400 mb-4">Coleção de automações para produtividade, organização de arquivos e tarefas repetitivas.</p>
-                    <div class="bg-green-900/30 p-4 rounded-lg mb-4">
-                        <h4 class="font-bold mb-2 text-green-300">O que você aprende:</h4>
-                        <ul class="text-sm space-y-1 text-gray-300">
-                            <li>✅ Python para automação</li>
-                            <li>✅ Manipulação de arquivos e pastas</li>
-                            <li>✅ Web scraping e APIs</li>
-                            <li>✅ Relatórios automáticos</li>
-                        </ul>
-                    </div>
-                    <div class="flex space-x-3">
-                        <a href="https://github.com/deivisan/automation-scripts" target="_blank" class="flex-1 bg-purple-500 hover:bg-purple-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Repositório
-                        </a>
-                        <a href="tutoriais.html#tutorial-python" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-book mr-1"></i> Tutorial
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Currículo Digital -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-indigo-600 to-cyan-600">
-                    <i class="fas fa-user-tie text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Currículo</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">📄 Currículo Digital Interativo</h3>
-                    <p class="text-gray-400 mb-4">Currículo profissional moderno com animações, seções interativas e design responsivo.</p>
-                    <div class="bg-green-900/30 p-4 rounded-lg mb-4">
-                        <h4 class="font-bold mb-2 text-green-300">O que você aprende:</h4>
-                        <ul class="text-sm space-y-1 text-gray-300">
-                            <li>✅ Design de currículos digitais</li>
-                            <li>✅ Animações CSS avançadas</li>
-                            <li>✅ SEO para portfólio pessoal</li>
-                            <li>✅ Personal branding online</li>
-                        </ul>
-                    </div>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/Curriculo-Deivison/" target="_blank" class="flex-1 bg-indigo-500 hover:bg-indigo-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Demo
-                        </a>
-                        <a href="https://github.com/deivisan/Curriculo-Deivison" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Experimentos -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-orange-600 to-red-700">
-                    <i class="fas fa-flask text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Experimentos</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">🧪 Experimentos e Protótipos</h3>
-                    <p class="text-gray-400 mb-4">Coleção de experimentos tecnológicos, protótipos e ideias inovadoras incluindo IA para geração de ideias de negócio.</p>
-                    <div class="bg-green-900/30 p-4 rounded-lg mb-4">
-                        <h4 class="font-bold mb-2 text-green-300">O que você encontra:</h4>
-                        <ul class="text-sm space-y-1 text-gray-300">
-                            <li>✅ IA para empreendedorismo</li>
-                            <li>✅ Protótipos web inovadores</li>
-                            <li>✅ Experimentos com APIs</li>
-                            <li>✅ Código experimental avançado</li>
-                        </ul>
-                    </div>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/Experimentos/" target="_blank" class="flex-1 bg-orange-500 hover:bg-orange-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Experimentos
-                        </a>
-                        <a href="https://github.com/deivisan/Experimentos" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Repositório
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Portfolio Pessoal -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-pink-600 to-rose-700">
-                    <i class="fas fa-portrait text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Portfolio</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">🎨 Portfolio Pessoal</h3>
-                    <p class="text-gray-400 mb-4">Portfolio profissional com projetos em destaque, habilidades técnicas e informações para oportunidades de trabalho.</p>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/" target="_blank" class="flex-1 bg-pink-500 hover:bg-pink-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Portfolio
-                        </a>
-                        <a href="https://github.com/deivisan/deivisan.github.io" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Serviços Freelancer -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-violet-600 to-purple-700">
-                    <i class="fas fa-briefcase text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Serviços</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">💼 Serviços Freelancer</h3>
-                    <p class="text-gray-400 mb-4">Plataforma de prestação de serviços com catálogo de soluções, preços transparentes e sistema de contratação direta.</p>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/FreelancerDeiviTech/" target="_blank" class="flex-1 bg-violet-500 hover:bg-violet-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Serviços
-                        </a>
-                        <a href="https://github.com/deivisan/FreelancerDeiviTech" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Perfil Profissional -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-emerald-600 to-green-700">
-                    <i class="fas fa-id-card text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Perfil</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">👤 Perfil Profissional</h3>
-                    <p class="text-gray-400 mb-4">Página de perfil profissional com biografia, habilidades, experiência e links para projetos e redes sociais.</p>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/Deivisan/" target="_blank" class="flex-1 bg-emerald-500 hover:bg-emerald-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Perfil
-                        </a>
-                        <a href="https://github.com/deivisan/Deivisan" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Configurador Notebook -->
-            <div class="project-card glass-card rounded-2xl overflow-hidden">
-                <div class="project-banner bg-gradient-to-br from-cyan-600 to-teal-700">
-                    <i class="fas fa-laptop text-6xl text-white/80 relative z-10"></i>
-                    <div class="project-overlay">
-                        <div class="text-center">
-                            <i class="fas fa-external-link-alt text-3xl text-white mb-2"></i>
-                            <p class="text-white font-bold">Ver Demo</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="p-8">
-                    <h3 class="text-2xl font-bold mb-3">💻 Configurador de Notebook</h3>
-                    <p class="text-gray-400 mb-4">Sistema interativo para personalização de notebooks com JavaScript modular e UX/UI moderna.</p>
-                    <div class="flex space-x-3">
-                        <a href="https://deivisan.github.io/DeiviTech-Monte-Seu-Notebook/" target="_blank" class="flex-1 bg-cyan-500 hover:bg-cyan-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fas fa-eye mr-1"></i> Ver Demo
-                        </a>
-                        <a href="https://github.com/deivisan/DeiviTech-Monte-Seu-Notebook" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm">
-                            <i class="fab fa-github mr-1"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-blue-600 to-purple-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-desktop text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">🖥️ DeiviTech Formatação</h3><p class="section-muted mb-4">Site completo para negócio de formatação com carrinho inteligente e análise IA.</p><div class="bg-green-900/30 p-4 rounded-lg mb-4"><h4 class="font-bold mb-2 text-green-300">O que você aprende:</h4><ul class="text-sm space-y-1 section-body"><li>✅ HTML5, CSS3 e JavaScript avançado</li><li>✅ Sistema de carrinho dinâmico</li><li>✅ Integração com WhatsApp API</li><li>✅ Design responsivo moderno</li></ul></div><div class="flex space-x-3"><a href="https://deivisan.github.io/DeiviTech-Formatacao/" target="_blank" class="flex-1 bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Demo</a><a href="https://github.com/deivisan/DeiviTech-Formatacao" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Código</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-purple-600 to-pink-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-robot text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">🤖 Scripts de Automação Python</h3><p class="section-muted mb-4">Coleção de automações para produtividade e organização de arquivos.</p><div class="bg-green-900/30 p-4 rounded-lg mb-4"><h4 class="font-bold mb-2 text-green-300">O que você aprende:</h4><ul class="text-sm space-y-1 section-body"><li>✅ Python para automação</li><li>✅ Manipulação de arquivos</li><li>✅ Web scraping e APIs</li><li>✅ Relatórios automáticos</li></ul></div><div class="flex space-x-3"><a href="https://github.com/deivisan/automation-scripts" target="_blank" class="flex-1 bg-purple-500 hover:bg-purple-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Repositório</a><a href="tutoriais.html#tutorial-python" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-book mr-1"></i> Tutorial</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-indigo-600 to-cyan-600 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-user-tie text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">📄 Currículo Digital Interativo</h3><p class="section-muted mb-4">Currículo profissional moderno com animações e design responsivo.</p><div class="flex space-x-3"><a href="https://deivisan.github.io/Curriculo-Deivison/" target="_blank" class="flex-1 bg-indigo-500 hover:bg-indigo-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Demo</a><a href="https://github.com/deivisan/Curriculo-Deivison" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Código</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-orange-600 to-red-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-flask text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">🧪 Experimentos e Protótipos</h3><p class="section-muted mb-4">Coleção de experimentos tecnológicos e protótipos inovadores.</p><div class="flex space-x-3"><a href="https://deivisan.github.io/Experimentos/" target="_blank" class="flex-1 bg-orange-500 hover:bg-orange-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Experimentos</a><a href="https://github.com/deivisan/Experimentos" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Repositório</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-pink-600 to-rose-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-portrait text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">🎨 Portfolio Pessoal</h3><p class="section-muted mb-4">Portfolio com projetos em destaque e informações profissionais.</p><div class="flex space-x-3"><a href="https://deivisan.github.io/" target="_blank" class="flex-1 bg-pink-500 hover:bg-pink-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Portfolio</a><a href="https://github.com/deivisan/deivisan.github.io" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Código</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-violet-600 to-purple-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-briefcase text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">💼 Serviços Freelancer</h3><p class="section-muted mb-4">Plataforma com catálogo de soluções e preços transparentes.</p><div class="flex space-x-3"><a href="https://deivisan.github.io/FreelancerDeiviTech/" target="_blank" class="flex-1 bg-violet-500 hover:bg-violet-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Serviços</a><a href="https://github.com/deivisan/FreelancerDeiviTech" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Código</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-emerald-600 to-green-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-id-card text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">👤 Perfil Profissional</h3><p class="section-muted mb-4">Página de perfil com biografia, habilidades e experiência.</p><div class="flex space-x-3"><a href="https://deivisan.github.io/Deivisan/" target="_blank" class="flex-1 bg-emerald-500 hover:bg-emerald-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Perfil</a><a href="https://github.com/deivisan/Deivisan" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Código</a></div></div>
+            <div class="service-card glass-card p-8 rounded-2xl"><div class="h-40 bg-gradient-to-br from-cyan-600 to-teal-700 rounded-xl flex items-center justify-center mb-6"><i class="fas fa-laptop text-5xl text-white/70"></i></div><h3 class="text-2xl font-bold mb-3">💻 Configurador de Notebook</h3><p class="section-muted mb-4">Sistema interativo de personalização com JavaScript modular.</p><div class="flex space-x-3"><a href="https://deivisan.github.io/DeiviTech-Monte-Seu-Notebook/" target="_blank" class="flex-1 bg-cyan-500 hover:bg-cyan-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fas fa-eye mr-1"></i> Ver Demo</a><a href="https://github.com/deivisan/DeiviTech-Monte-Seu-Notebook" target="_blank" class="flex-1 bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-bold text-center transition-all text-sm"><i class="fab fa-github mr-1"></i> Código</a></div></div>
         </div>
-
-        <!-- CTA -->
         <div class="text-center mt-16 glass-card p-10 rounded-2xl">
-            <h3 class="text-3xl font-bold mb-4">
-                <span class="gradient-text">Precisa de Ajuda Técnica?</span>
-            </h3>
-            <p class="text-gray-400 mb-6 max-w-2xl mx-auto">
-                Se você é uma ONG, igreja, projeto social ou pessoa que precisa de suporte em informática,
-                estou aqui para ajudar — gratuitamente.
-            </p>
-            <a href="https://wa.me/5575981231019?text=Olá! Vi os projetos open source e preciso de ajuda! 🙏" target="_blank"
-               class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 px-10 py-4 rounded-full font-bold hover:from-yellow-400 hover:to-yellow-500 transition-all transform hover:scale-105 inline-flex items-center gap-2">
-                <i class="fab fa-whatsapp"></i> Solicitar Ajuda Gratuita
-            </a>
+            <h3 class="text-3xl font-bold mb-4 section-title">Precisa de Ajuda Técnica?</h3>
+            <p class="section-muted mb-6 max-w-2xl mx-auto">Se você é uma ONG, igreja, projeto social ou pessoa que precisa de suporte em informática, estou aqui para ajudar.</p>
+            <a href="https://wa.me/5575981231019?text=Olá! Vi os projetos open source e preciso de ajuda! 🙏" target="_blank" class="btn-primary text-white px-10 py-4 rounded-full font-bold inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Solicitar Ajuda Gratuita</a>
         </div>
     </div>
 </section>
-
-<!-- FOOTER -->
 <footer class="bg-gray-950 py-12 border-t border-gray-800">
     <div class="container mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
-            <div>
-                <h3 class="text-2xl font-bold mb-4">
-                    <span class="text-white">Filantropia</span>
-                    <span class="gradient-text">DeiviTech</span>
-                </h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Conhecimento livre, tecnologia com propósito e fé em ação.
-                    <em class="text-yellow-400">"Para honra e glória de Deus"</em>
-                </p>
-            </div>
-            <div>
-                <h4 class="font-bold text-gray-300 mb-4">Contato</h4>
-                <ul class="space-y-2 text-sm text-gray-500">
-                    <li><i class="fab fa-whatsapp text-green-500 mr-2"></i> (75) 98123-1019</li>
-                    <li><i class="fas fa-envelope text-blue-500 mr-2"></i> deivilsantana@outlook.com</li>
-                    <li><i class="fab fa-github mr-2"></i> github.com/deivisan</li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="font-bold text-gray-300 mb-4">Seja Voluntário</h4>
-                <p class="text-sm text-gray-500 mb-3">Junte-se a nós para fazer o bem através da tecnologia.</p>
-                <a href="https://wa.me/5575981231019?text=Olá! Quero ser voluntário! 🙌" target="_blank"
-                   class="inline-flex items-center gap-2 bg-yellow-500/20 text-yellow-300 px-5 py-2 rounded-full text-sm font-bold hover:bg-yellow-500/30 transition-all">
-                    <i class="fas fa-hands-helping"></i> Quero Ajudar
-                </a>
-            </div>
+            <div><h3 class="text-2xl font-bold mb-4 text-white">Filantropia <span class="gradient-text">DeiviTech</span></h3><p class="section-muted text-sm leading-relaxed">Conhecimento livre e tecnologia a serviço das pessoas.</p></div>
+            <div><h4 class="font-bold text-gray-300 mb-4">Links</h4><ul class="space-y-2 text-sm section-muted"><li><a href="index.html" class="hover:text-green-400 transition-colors">Início</a></li><li><a href="projetos.html" class="hover:text-green-400 transition-colors">Projetos</a></li><li><a href="tutoriais.html" class="hover:text-green-400 transition-colors">Tutoriais</a></li><li><a href="parcerias.html" class="hover:text-green-400 transition-colors">Parcerias</a></li><li><a href="comunidade.html" class="hover:text-green-400 transition-colors">Comunidade</a></li></ul></div>
+            <div><h4 class="font-bold text-gray-300 mb-4">Contato</h4><ul class="space-y-3 text-sm"><li><a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 section-muted hover:text-green-400"><i class="fab fa-whatsapp text-green-500"></i> (75) 98123-1019</a></li><li><a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 section-muted hover:text-blue-400"><i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com</a></li></ul></div>
         </div>
-        <div class="border-t border-gray-800 pt-8 text-center">
-            <p class="text-gray-500 text-sm mb-2">
-                © 2025 Filantropia DeiviTech — <strong class="text-yellow-400">"Para honra e glória de Deus"</strong>
-            </p>
-            <p class="text-gray-600 text-xs">
-                Feito com fé e amor ☕ •
-                <a href="https://deivisan.github.io/FreelancerDeiviTech/" target="_blank" class="text-green-500 hover:text-green-400">Serviços Comerciais</a>
-            </p>
-        </div>
+        <div class="border-t border-gray-800 pt-8 text-center"><p class="section-muted text-sm">© 2025 Filantropia DeiviTech — <span class="text-yellow-400 font-semibold">propósito com integridade</span></p></div>
     </div>
 </footer>
-
 </body>
 </html>
