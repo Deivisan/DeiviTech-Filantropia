@@ -1,476 +1,368 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Parcerias - Filantropia DeiviTech</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
+    <title>Parcerias — Filantropia DeiviTech</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-      .hero-bg {
-        background: linear-gradient(
-          135deg,
-          #059669 0%,
-          #10b981 50%,
-          #34d399 100%
-        );
-      }
-      .partner-card {
-        transition: all 0.3s ease;
-        position: relative;
-        overflow: hidden;
-      }
-      .partner-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.25);
-      }
-      .gradient-text {
-        background: linear-gradient(45deg, #10b981, #34d399, #6ee7b7);
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-      .impact-metric {
-        background: linear-gradient(45deg, rgba(16, 185, 129, 0.1), rgba(52, 211, 153, 0.1));
-        border: 1px solid rgba(16, 185, 129, 0.3);
-        border-radius: 12px;
-        padding: 1.5rem;
-        margin: 1rem 0;
-      }
+        * { scroll-behavior: smooth; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 30%, #065f46 70%, #047857 100%);
+        }
+        .glass-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .glass-card:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: rgba(16,185,129,0.4);
+            transform: translateY(-4px);
+        }
+        .gradient-text {
+            background: linear-gradient(45deg, #34d399, #10b981, #6ee7b7);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .partner-card {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .partner-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -12px rgba(0,0,0,0.25);
+        }
+        .cross-icon {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-divider {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #10b981, #34d399);
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+        .volunteer-bg {
+            background: linear-gradient(135deg, rgba(251,191,36,0.1), rgba(245,158,11,0.05));
+            border: 1px solid rgba(251,191,36,0.2);
+        }
+        .faith-border { border-left: 4px solid #fbbf24; }
     </style>
-  </head>
-  <body class="bg-gray-900 text-white">
-    <!-- Navigation -->
-    <nav class="bg-gray-800 shadow-lg">
-      <div class="container mx-auto px-6 py-4">
-        <div class="flex justify-between items-center">
-          <a href="index.html" class="text-2xl font-bold gradient-text">Filantropia DeiviTech</a>
-          <div class="space-x-6">
-            <a href="index.html" class="hover:text-green-400 transition-colors">Início</a>
-            <a href="projetos.html" class="hover:text-green-400 transition-colors">Projetos</a>
-            <a href="tutoriais.html" class="hover:text-green-400 transition-colors">Tutoriais</a>
-            <a href="parcerias.html" class="text-green-400 border-b-2 border-green-400">Parcerias</a>
-            <a href="comunidade.html" class="hover:text-green-400 transition-colors">Comunidade</a>
-          </div>
+</head>
+<body class="bg-gray-950 text-white font-sans antialiased">
+
+<!-- NAV -->
+<nav class="fixed w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800/50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold tracking-tight">
+            <span class="text-white">Filantropia</span>
+            <span class="gradient-text">DeiviTech</span>
+        </a>
+        <div class="hidden md:flex space-x-6 text-sm font-medium">
+            <a href="index.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Início</a>
+            <a href="projetos.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Projetos</a>
+            <a href="tutoriais.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Tutoriais</a>
+            <a href="parcerias.html" class="text-green-400 border-b-2 border-green-400 pb-1">Parcerias</a>
+            <a href="comunidade.html" class="text-gray-300 hover:text-green-400 transition-colors pb-1">Comunidade</a>
         </div>
-      </div>
-    </nav>
+        <a href="https://wa.me/5575981231019?text=Olá! Vim pelo site Filantropia DeiviTech 🙏" target="_blank"
+           class="bg-green-600 hover:bg-green-500 text-white px-5 py-2 rounded-full text-sm font-bold transition-all flex items-center gap-2">
+            <i class="fab fa-whatsapp"></i><span class="hidden sm:inline">Fale Conosco</span>
+        </a>
+    </div>
+</nav>
 
-    <!-- Header -->
-    <header class="hero-bg py-16 relative overflow-hidden">
-      <div class="absolute inset-0 bg-black opacity-20"></div>
-      <div class="container mx-auto px-6 relative z-10 text-center">
-        <h1 class="text-5xl font-bold mb-4">
-          <span class="text-white">Organizações</span>
-          <span class="gradient-text">Inspiradoras</span>
-        </h1>
-        <p class="text-2xl mb-8 opacity-90">
-          Conhecendo organizações que fazem a diferença na inclusão digital
-        </p>
-      </div>
-    </header>
+<!-- HERO -->
+<section class="hero-gradient min-h-screen flex items-center pt-20">
+    <div class="container mx-auto px-6 relative z-10">
+        <div class="text-center">
+            <div class="inline-flex items-center gap-2 bg-green-900/40 text-green-300 px-4 py-2 rounded-full text-sm mb-6 border border-green-700/30">
+                <i class="fas fa-handshake"></i> Juntos Somos Mais Fortes
+            </div>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
+                <span class="text-white">Parcerias</span>
+                <span class="gradient-text">Sociais</span>
+            </h1>
+            <p class="text-xl text-gray-300 mb-4 max-w-3xl mx-auto">
+                "Onde dois ou mais estão reunidos em meu nome..." <strong class="text-yellow-400">Mt 18:20</strong>
+            </p>
+            <p class="text-lg text-gray-400 mb-10 max-w-2xl mx-auto">
+                Buscamos parcerias com ONGs, igrejas, projetos sociais e organizações
+                que compartilham nossa visão: usar a tecnologia para transformar vidas.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/5575981231019?text=Olá! Gostaria de propor uma parceria 🙏" target="_blank"
+                   class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 px-8 py-4 rounded-full font-bold hover:from-yellow-400 hover:to-yellow-500 transition-all transform hover:scale-105 inline-flex items-center gap-2">
+                    <i class="fas fa-handshake"></i> Propor Parceria
+                </a>
+                <a href="https://wa.me/5575981231019?text=Olá! Preciso de apoio técnico para minha ONG 🙏" target="_blank"
+                   class="glass-card text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition-all transform hover:scale-105 inline-flex items-center gap-2">
+                    <i class="fas fa-hands-helping"></i> Solicitar Apoio
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
 
-    <!-- Impact Section -->
-    <section class="py-16 bg-gray-800">
-      <div class="container mx-auto px-6">
-        <div class="text-center mb-12">
-          <h2 class="text-3xl font-bold mb-6">🌟 Nosso Compromisso</h2>
-          <p class="text-xl text-gray-300 max-w-4xl mx-auto">
-            Embora ainda não tenhamos parcerias formais estabelecidas, admiramos profundamente
-            o trabalho dessas organizações e gostaríamos de contribuir para sua missão de
-            promover inclusão digital e diversidade na tecnologia.
-          </p>
+<!-- ONGs E PARCEIROS -->
+<section class="py-20">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-14">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Organizações Parceiras</h2>
+            <div class="section-divider"></div>
+            <p class="text-lg text-gray-400 mt-6 max-w-2xl mx-auto">
+                Nosso compromisso é com a inclusão digital, o empoderamento e a dignidade humana.
+                Cada parceria é uma semente de transformação.
+            </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="impact-metric text-center">
-            <div class="text-4xl font-bold text-green-400 mb-2">6</div>
-            <div class="text-lg font-semibold mb-2">ONGs Inspiradoras</div>
-            <div class="text-gray-300 text-sm">
-              Organizações que admiramos e apoiamos com nossa divulgação
+            <div class="partner-card glass-card p-8 rounded-2xl text-center">
+                <div class="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-globe text-3xl text-green-400"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">ONGs de Inclusão Digital</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                    Projetos que levam computação e internet para comunidades
+                    sem acesso. Buscamos parcerias para doação de conhecimento,
+                    mentoria e suporte técnico.
+                </p>
+                <div class="flex flex-wrap justify-center gap-2 mb-4">
+                    <span class="bg-green-900/40 text-green-300 px-3 py-1 rounded-full text-xs">Inclusão</span>
+                    <span class="bg-green-900/40 text-green-300 px-3 py-1 rounded-full text-xs">Doação</span>
+                    <span class="bg-green-900/40 text-green-300 px-3 py-1 rounded-full text-xs">Mentoria</span>
+                </div>
+                <a href="https://wa.me/5575981231019?text=Olá! Somos uma ONG e gostaríamos de parceria 🙏" target="_blank"
+                   class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white px-6 py-3 rounded-full font-bold text-sm transition-all">
+                    <i class="fab fa-whatsapp"></i> Propor Parceria
+                </a>
             </div>
-          </div>
 
-          <div class="impact-metric text-center">
-            <div class="text-4xl font-bold text-blue-400 mb-2">🚀</div>
-            <div class="text-lg font-semibold mb-2">Potencial de Parceria</div>
-            <div class="text-gray-300 text-sm">
-              Buscamos conexões genuínas para colaboração futura
+            <div class="partner-card glass-card p-8 rounded-2xl text-center">
+                <div class="w-20 h-20 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-church text-3xl text-blue-400"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Comunidades Religiosas</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                    Igrejas e comunidades de fé que precisam de sites,
+                    sistemas de comunicação ou apoio técnico para suas atividades sociais.
+                </p>
+                <div class="flex flex-wrap justify-center gap-2 mb-4">
+                    <span class="bg-blue-900/40 text-blue-300 px-3 py-1 rounded-full text-xs">Sites</span>
+                    <span class="bg-blue-900/40 text-blue-300 px-3 py-1 rounded-full text-xs">Sistemas</span>
+                    <span class="bg-blue-900/40 text-blue-300 px-3 py-1 rounded-full text-xs">Apoio</span>
+                </div>
+                <a href="https://wa.me/5575981231019?text=Olá! Nossa igreja/comunidade precisa de ajuda técnica 🙏" target="_blank"
+                   class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-full font-bold text-sm transition-all">
+                    <i class="fab fa-whatsapp"></i> Pedir Ajuda
+                </a>
             </div>
-          </div>
 
-          <div class="impact-metric text-center">
-            <div class="text-4xl font-bold text-purple-400 mb-2">💙</div>
-            <div class="text-lg font-semibold mb-2">Apoio Comunitário</div>
-            <div class="text-gray-300 text-sm">
-              Divulgamos causas que acreditamos e apoiamos
+            <div class="partner-card glass-card p-8 rounded-2xl text-center">
+                <div class="w-20 h-20 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-school text-3xl text-yellow-400"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Escolas e Projetos Educacionais</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                    Instituições de ensino e projetos sociais que ensinam
+                    jovens e crianças a programar, usar computadores ou
+                    desenvolver habilidades digitais.
+                </p>
+                <div class="flex flex-wrap justify-center gap-2 mb-4">
+                    <span class="bg-yellow-900/40 text-yellow-300 px-3 py-1 rounded-full text-xs">Ensino</span>
+                    <span class="bg-yellow-900/40 text-yellow-300 px-3 py-1 rounded-full text-xs">Juventude</span>
+                    <span class="bg-yellow-900/40 text-yellow-300 px-3 py-1 rounded-full text-xs">Gratuito</span>
+                </div>
+                <a href="https://wa.me/5575981231019?text=Olá! Trabalho com educação e preciso de apoio 🙏" target="_blank"
+                   class="inline-flex items-center gap-2 bg-yellow-500 hover:bg-yellow-400 text-gray-900 px-6 py-3 rounded-full font-bold text-sm transition-all">
+                    <i class="fas fa-handshake"></i> Solicitar Apoio
+                </a>
             </div>
-          </div>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Partners Section -->
-    <section class="py-16">
-      <div class="container mx-auto px-6">
-        <div class="text-center mb-12">
-          <h2 class="text-3xl font-bold mb-6">🤝 Organizações que Admiramos</h2>
-          <p class="text-xl text-gray-300 max-w-4xl mx-auto">
-            Conhecemos e apoiamos o trabalho dessas organizações que compartilham nossa visão
-            de um mundo mais inclusivo através da tecnologia. Gostaríamos de estabelecer
-            conexões genuínas para colaboração futura.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <!-- Black Girls Code -->
-          <div class="partner-card bg-gray-800 p-8 rounded-xl">
-            <div class="flex items-center mb-6">
-              <div class="w-16 h-16 bg-pink-500 rounded-full flex items-center justify-center mr-4">
-                <i class="fas fa-code text-2xl text-white"></i>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold">Black Girls Code</h3>
-                <p class="text-gray-300">Empoderando meninas negras através da tecnologia</p>
-              </div>
-            </div>
-
-            <p class="text-gray-300 mb-6">
-              A Black Girls Code é uma organização global que trabalha para aumentar a representação
-              de mulheres negras na indústria de tecnologia, oferecendo programas gratuitos de
-              codificação e mentoria.
+<!-- COMO SER PARCEIRO -->
+<section class="py-20 bg-gray-900/50">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-14">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Como Ser Parceiro</h2>
+            <div class="section-divider"></div>
+            <p class="text-lg text-gray-400 mt-6 max-w-2xl mx-auto">
+                Não existe burocracia. Não existe custo. Existe apenas a vontade
+                de fazer o bem juntos.
             </p>
-
-            <div class="bg-pink-900 p-4 rounded mb-6">
-              <h4 class="font-bold mb-2">💙 Por que admiramos:</h4>
-              <ul class="text-sm space-y-1">
-                <li>✅ Foco em empoderamento de meninas negras</li>
-                <li>✅ Programas gratuitos de codificação</li>
-                <li>✅ Impacto global na diversidade tech</li>
-                <li>✅ Metodologia comprovada de sucesso</li>
-              </ul>
-            </div>
-
-            <div class="flex space-x-3">
-              <a
-                href="https://www.blackgirlscode.com/"
-                target="_blank"
-                class="flex-1 bg-pink-500 hover:bg-pink-600 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-external-link-alt mr-2"></i>Visitar Site
-              </a>
-              <a
-                href="mailto:info@blackgirlscode.com"
-                class="flex-1 bg-gray-600 hover:bg-gray-700 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-envelope mr-2"></i>Contato
-              </a>
-            </div>
-          </div>
-
-          <!-- All Star Code -->
-          <div class="partner-card bg-gray-800 p-8 rounded-xl">
-            <div class="flex items-center mb-6">
-              <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mr-4">
-                <i class="fas fa-star text-2xl text-white"></i>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold">All Star Code</h3>
-                <p class="text-gray-300">Desenvolvendo o próximo bilhão de codificadores</p>
-              </div>
-            </div>
-
-            <p class="text-gray-300 mb-6">
-              A All Star Code oferece educação gratuita em codificação para jovens de comunidades
-              sub-representadas, com foco especial em jovens negros e latinos nos Estados Unidos.
-            </p>
-
-            <div class="bg-blue-900 p-4 rounded mb-6">
-              <h4 class="font-bold mb-2">💙 Por que admiramos:</h4>
-              <ul class="text-sm space-y-1">
-                <li>✅ Foco em jovens negros e latinos</li>
-                <li>✅ Educação gratuita em codificação</li>
-                <li>✅ Metodologia prática e acessível</li>
-                <li>✅ Resultados comprovados em empregabilidade</li>
-              </ul>
-            </div>
-
-            <div class="flex space-x-3">
-              <a
-                href="https://www.allstarcode.org/"
-                target="_blank"
-                class="flex-1 bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-external-link-alt mr-2"></i>Visitar Site
-              </a>
-              <a
-                href="mailto:info@allstarcode.org"
-                class="flex-1 bg-gray-600 hover:bg-gray-700 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-envelope mr-2"></i>Contato
-              </a>
-            </div>
-          </div>
-
-          <!-- Black Professionals in Tech -->
-          <div class="partner-card bg-gray-800 p-8 rounded-xl">
-            <div class="flex items-center mb-6">
-              <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mr-4">
-                <i class="fas fa-users text-2xl text-white"></i>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold">Black Professionals in Tech</h3>
-                <p class="text-gray-300">Construindo uma comunidade de profissionais negros na tech</p>
-              </div>
-            </div>
-
-            <p class="text-gray-300 mb-6">
-              Uma comunidade global que conecta profissionais negros na indústria de tecnologia,
-              oferecendo networking, mentoria e oportunidades de desenvolvimento profissional.
-            </p>
-
-            <div class="bg-green-900 p-4 rounded mb-6">
-              <h4 class="font-bold mb-2">💙 Por que admiramos:</h4>
-              <ul class="text-sm space-y-1">
-                <li>✅ Comunidade global de profissionais negros</li>
-                <li>✅ Foco em networking e mentoria</li>
-                <li>✅ Oportunidades de desenvolvimento profissional</li>
-                <li>✅ Representação na indústria tech</li>
-              </ul>
-            </div>
-
-            <div class="flex space-x-3">
-              <a
-                href="https://www.blackprofessionalsintech.com/"
-                target="_blank"
-                class="flex-1 bg-green-500 hover:bg-green-600 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-external-link-alt mr-2"></i>Visitar Site
-              </a>
-              <a
-                href="mailto:info@blackprofessionalsintech.com"
-                class="flex-1 bg-gray-600 hover:bg-gray-700 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-envelope mr-2"></i>Contato
-              </a>
-            </div>
-          </div>
-
-          <!-- Data 4 Black Lives -->
-          <div class="partner-card bg-gray-800 p-8 rounded-xl">
-            <div class="flex items-center mb-6">
-              <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mr-4">
-                <i class="fas fa-database text-2xl text-white"></i>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold">Data 4 Black Lives</h3>
-                <p class="text-gray-300">Usando dados para combater injustiças raciais</p>
-              </div>
-            </div>
-
-            <p class="text-gray-300 mb-6">
-              Uma organização que capacita comunidades negras com ferramentas de dados e análise
-              para combater injustiças sistêmicas e promover mudanças sociais positivas.
-            </p>
-
-            <div class="bg-purple-900 p-4 rounded mb-6">
-              <h4 class="font-bold mb-2">💙 Por que admiramos:</h4>
-              <ul class="text-sm space-y-1">
-                <li>✅ Uso de dados para justiça social</li>
-                <li>✅ Capacitação em ciência de dados</li>
-                <li>✅ Foco em comunidades negras</li>
-                <li>✅ Abordagem inovadora contra injustiças</li>
-              </ul>
-            </div>
-
-            <div class="flex space-x-3">
-              <a
-                href="https://d4bl.org/"
-                target="_blank"
-                class="flex-1 bg-purple-500 hover:bg-purple-600 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-external-link-alt mr-2"></i>Visitar Site
-              </a>
-              <a
-                href="mailto:info@d4bl.org"
-                class="flex-1 bg-gray-600 hover:bg-gray-700 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-envelope mr-2"></i>Contato
-              </a>
-            </div>
-          </div>
-
-          <!-- Laboratoria -->
-          <div class="partner-card bg-gray-800 p-8 rounded-xl">
-            <div class="flex items-center mb-6">
-              <div class="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mr-4">
-                <i class="fas fa-graduation-cap text-2xl text-white"></i>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold">Laboratoria</h3>
-                <p class="text-gray-300">Transformando vidas através da educação digital</p>
-              </div>
-            </div>
-
-            <p class="text-gray-300 mb-6">
-              A Laboratoria capacita mulheres jovens de baixa renda na América Latina com habilidades
-              digitais, oferecendo formação intensiva em desenvolvimento web e inserção no mercado de trabalho.
-            </p>
-
-            <div class="bg-orange-900 p-4 rounded mb-6">
-              <h4 class="font-bold mb-2">💙 Por que admiramos:</h4>
-              <ul class="text-sm space-y-1">
-                <li>✅ Foco em mulheres de baixa renda</li>
-                <li>✅ Formação intensiva em desenvolvimento web</li>
-                <li>✅ Inserção no mercado de trabalho</li>
-                <li>✅ Modelo sustentável e replicável</li>
-              </ul>
-            </div>
-
-            <div class="flex space-x-3">
-              <a
-                href="https://www.laboratoria.la/"
-                target="_blank"
-                class="flex-1 bg-orange-500 hover:bg-orange-600 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-external-link-alt mr-2"></i>Visitar Site
-              </a>
-              <a
-                href="mailto:contacto@laboratoria.la"
-                class="flex-1 bg-gray-600 hover:bg-gray-700 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-envelope mr-2"></i>Contato
-              </a>
-            </div>
-          </div>
-
-          <!-- Girls Who Code -->
-          <div class="partner-card bg-gray-800 p-8 rounded-xl">
-            <div class="flex items-center mb-6">
-              <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mr-4">
-                <i class="fas fa-code-branch text-2xl text-white"></i>
-              </div>
-              <div>
-                <h3 class="text-2xl font-bold">Girls Who Code</h3>
-                <p class="text-gray-300">Inspirando e educando meninas na computação</p>
-              </div>
-            </div>
-
-            <p class="text-gray-300 mb-6">
-              A Girls Who Code trabalha para fechar a lacuna de gênero na tecnologia,
-              oferecendo programas gratuitos de codificação para meninas do ensino médio.
-            </p>
-
-            <div class="bg-red-900 p-4 rounded mb-6">
-              <h4 class="font-bold mb-2">💙 Por que admiramos:</h4>
-              <ul class="text-sm space-y-1">
-                <li>✅ Fechar a lacuna de gênero na tecnologia</li>
-                <li>✅ Programas gratuitos para meninas</li>
-                <li>✅ Foco no ensino médio</li>
-                <li>✅ Resultados comprovados em participação feminina</li>
-              </ul>
-            </div>
-
-            <div class="flex space-x-3">
-              <a
-                href="https://girlswhocode.com/"
-                target="_blank"
-                class="flex-1 bg-red-500 hover:bg-red-600 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-external-link-alt mr-2"></i>Visitar Site
-              </a>
-              <a
-                href="mailto:info@girlswhocode.com"
-                class="flex-1 bg-gray-600 hover:bg-gray-700 py-3 rounded-lg font-bold text-center transition-all"
-              >
-                <i class="fas fa-envelope mr-2"></i>Contato
-              </a>
-            </div>
-          </div>
         </div>
 
-        <!-- Call to Action -->
-        <div class="text-center mt-16 bg-gradient-to-r from-green-600 to-blue-600 p-8 rounded-xl">
-          <h3 class="text-3xl font-bold mb-4">🤝 Interessado em Futura Parceria?</h3>
-          <p class="text-xl mb-6">
-            Se sua organização trabalha com inclusão digital e diversidade na tecnologia,
-            adoraríamos conhecer seu trabalho e explorar possibilidades de colaboração futura!
-          </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://wa.me/5575981231019?text=Olá! Vi as organizações que você admira na Filantropia DeiviTech. Gostaria de conversar sobre possíveis colaborações futuras."
-               class="bg-white text-gray-900 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition-all">
-              <i class="fas fa-handshake mr-2"></i>Conversar sobre Parcerias
-            </a>
-            <a href="comunidade.html" class="bg-gray-800 text-white px-8 py-3 rounded-lg font-bold hover:bg-gray-700 transition-all">
-              <i class="fas fa-users mr-2"></i>Ver Comunidade
-            </a>
-          </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="text-center glass-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-green-400 font-bold text-xl">1</span>
+                </div>
+                <h3 class="font-bold mb-2">Entre em Contato</h3>
+                <p class="text-gray-400 text-sm">Mande mensagem pelo WhatsApp ou email.</p>
+            </div>
+            <div class="text-center glass-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-blue-400 font-bold text-xl">2</span>
+                </div>
+                <h3 class="font-bold mb-2">Conversemos</h3>
+                <p class="text-gray-400 text-sm">Entenda suas necessidades e possibilidades.</p>
+            </div>
+            <div class="text-center glass-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-yellow-400 font-bold text-xl">3</span>
+                </div>
+                <h3 class="font-bold mb-2">Planejamento</h3>
+                <p class="text-gray-400 text-sm">Definimos juntos o que posso ajudar.</p>
+            </div>
+            <div class="text-center glass-card p-6 rounded-2xl">
+                <div class="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-purple-400 font-bold text-xl">4</span>
+                </div>
+                <h3 class="font-bold mb-2">Executar</h3>
+                <p class="text-gray-400 text-sm">Mãos à obra! Sem custo, com amor.</p>
+            </div>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 py-8 border-t border-gray-700">
-      <div class="container mx-auto px-6 text-center">
-        <div class="mb-6">
-          <h3 class="text-xl font-bold mb-4">Filantropia DeiviTech</h3>
-          <p class="text-gray-400 max-w-2xl mx-auto">
-            Acreditamos que parcerias estratégicas são essenciais para criar
-            um impacto duradouro e inclusivo na comunidade tecnológica.
-          </p>
-        </div>
+<!-- VOLUNTARIADO -->
+<section class="py-20">
+    <div class="container mx-auto px-6">
+        <div class="volunteer-bg p-10 md:p-14 rounded-3xl">
+            <div class="text-center mb-10">
+                <i class="fas fa-hands-helping text-5xl text-yellow-400 mb-4"></i>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text">Chamado ao Voluntariado</span>
+                </h2>
+                <div class="section-divider"></div>
+                <p class="text-lg text-gray-300 mt-6 max-w-3xl mx-auto">
+                    Se você é dev, designer, professor ou apenas tem disposição para ajudar —
+                    precisamos de você. Juntos podemos fazer muito mais.
+                </p>
+            </div>
 
-        <div class="flex justify-center space-x-6 mb-6">
-          <a
-            href="https://github.com/deivisan"
-            target="_blank"
-            class="text-gray-400 hover:text-white"
-          >
-            <i class="fab fa-github text-xl"></i>
-          </a>
-          <a
-            href="https://br.linkedin.com/in/deivison-santana-4690b81b0"
-            target="_blank"
-            class="text-gray-400 hover:text-white"
-          >
-            <i class="fab fa-linkedin text-xl"></i>
-          </a>
-          <a
-            href="https://wa.me/5575981231019"
-            target="_blank"
-            class="text-gray-400 hover:text-white"
-          >
-            <i class="fab fa-whatsapp text-xl"></i>
-          </a>
-        </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-300">
+                        <i class="fas fa-laptop-code mr-2"></i> O que posso fazer por você
+                    </h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Criar site ou landing page para sua ONG/igreja</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Configurar computadores e redes comunitárias</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Dar aulas de informática básica para comunidades</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Desenvolver sistemas simples para gestão de projetos sociais</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Ajudar com digitalização de processos e documentos</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-300">
+                        <i class="fas fa-users mr-2"></i> O que você pode fazer por nós
+                    </h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Compartilhar conhecimento com quem está começando</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Contribuir com código nos nossos projetos open source</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Conectar pessoas que precisam de ajuda técnica</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Difundir o projeto e seus valores cristãos</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <span>Oferecer-se como mentor para iniciantes</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
 
-        <div class="text-gray-400">
-          <p>
-            &copy; 2025 Filantropia DeiviTech. Conhecimento livre para todos.
-          </p>
-          <p class="mt-2">
-            Feito com ❤️ para a comunidade •
-            <a
-              href="https://deivisan.github.io/FreelancerDeiviTech/"
-              class="text-green-400 hover:text-green-300"
-              target="_blank"
-              >Serviços Comerciais</a
-            >
-          </p>
-          <div class="mt-4 flex justify-center">
-            <a href="https://wa.me/5575981231019?text=Olá! Gostaria de apoiar a Filantropia DeiviTech com uma doação voluntária 💙" target="_blank"
-               class="bg-green-600 hover:bg-green-700 px-6 py-2 rounded-lg font-bold text-sm transition-all flex items-center">
-              <i class="fas fa-heart mr-2"></i>Apoie o Projeto (Voluntário)
-            </a>
-          </div>
+            <div class="text-center mt-10">
+                <a href="https://wa.me/5575981231019?text=Olá! Quero ser voluntário na Filantropia DeiviTech 🙌" target="_blank"
+                   class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 px-10 py-4 rounded-full font-bold hover:from-yellow-400 hover:to-yellow-500 transition-all transform hover:scale-105 inline-flex items-center gap-2">
+                    <i class="fab fa-whatsapp"></i> Quero Ser Voluntário
+                </a>
+            </div>
         </div>
-      </div>
-    </footer>
-  </body>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-950 py-12 border-t border-gray-800">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+            <div>
+                <h3 class="text-2xl font-bold mb-4">
+                    <span class="text-white">Filantropia</span>
+                    <span class="gradient-text">DeiviTech</span>
+                </h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Conhecimento livre, tecnologia com propósito e fé em ação.
+                    <em class="text-yellow-400">"Para honra e glória de Deus"</em>
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-300 mb-4">Links</h4>
+                <ul class="space-y-2 text-sm text-gray-500">
+                    <li><a href="index.html" class="hover:text-green-400 transition-colors">Início</a></li>
+                    <li><a href="projetos.html" class="hover:text-green-400 transition-colors">Projetos</a></li>
+                    <li><a href="tutoriais.html" class="hover:text-green-400 transition-colors">Tutoriais</a></li>
+                    <li><a href="parcerias.html" class="hover:text-green-400 transition-colors">Parcerias</a></li>
+                    <li><a href="comunidade.html" class="hover:text-green-400 transition-colors">Comunidade</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-300 mb-4">Contato</h4>
+                <ul class="space-y-3 text-sm">
+                    <li>
+                        <a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-green-400 transition-colors">
+                            <i class="fab fa-whatsapp text-green-500"></i> (75) 98123-1019
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 text-gray-400 hover:text-blue-400 transition-colors">
+                            <i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 text-center">
+            <p class="text-gray-500 text-sm mb-2">© 2025 Filantropia DeiviTech — <strong class="text-yellow-400">"Para honra e glória de Deus"</strong></p>
+            <p class="text-gray-600 text-xs">Feito com fé e amor ☕ • <a href="https://deivisan.github.io/FreelancerDeiviTech/" target="_blank" class="text-green-500">Serviços Comerciais</a></p>
+        </div>
+    </div>
+</footer>
+
+</body>
 </html>

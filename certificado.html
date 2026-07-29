@@ -3,182 +3,248 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Certificado - Filantropia DeiviTech</title>
+    <title>Certificado — Filantropia DeiviTech</title>
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        .certificate-bg {
-            background: linear-gradient(135deg, #059669 0%, #10b981 50%, #34d399 100%);
+        .cert-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 30%, #065f46 70%, #047857 100%);
         }
-        .certificate-card {
+        .cert-card {
             background: white;
-            border-radius: 20px;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25), 0 0 60px rgba(16,185,129,0.15);
             position: relative;
             overflow: hidden;
         }
-        .certificate-card::before {
+        .cert-card::before {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 10px;
-            background: linear-gradient(90deg, #059669, #10b981, #34d399);
+            top: 0; left: 0; right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #fbbf24, #10b981, #34d399, #fbbf24);
+        }
+        .cert-card::after {
+            content: '';
+            position: absolute;
+            top: 12px; left: 12px; right: 12px; bottom: 12px;
+            border: 2px solid rgba(16,185,129,0.2);
+            border-radius: 18px;
+            pointer-events: none;
+        }
+        .cross-icon {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b, #fcd34d);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
         .signature-line {
             border-bottom: 2px solid #10b981;
-            width: 200px;
-            margin: 20px auto;
+            width: 180px;
+            margin: 24px auto 0;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #10b981, #059669);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #34d399, #10b981);
+            transform: scale(1.03);
+        }
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.2);
+            transform: scale(1.03);
+        }
+        .badge {
+            background: rgba(251,191,36,0.15);
+            border: 1px solid rgba(251,191,36,0.3);
         }
     </style>
 </head>
-<body class="bg-gray-100 min-h-screen">
-    <div class="container mx-auto px-6 py-12">
-        <div class="max-w-4xl mx-auto">
-            <!-- Header -->
+<body class="bg-gray-950 min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl mx-auto">
+
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <a href="index.html" class="inline-flex items-center gap-2 text-gray-400 hover:text-green-400 transition-colors mb-6">
+                <i class="fas fa-arrow-left"></i> Voltar ao site
+            </a>
+            <div class="inline-flex items-center gap-2 badge px-4 py-2 rounded-full text-yellow-300 text-sm mb-4">
+                <i class="fas fa-cross"></i> Conhecimento que Transforma Vidas
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-2">🎓 Certificado</h1>
+            <p class="text-gray-400">Filantropia DeiviTech — Gratuito e para Todos</p>
+        </div>
+
+        <!-- Certificate -->
+        <div class="cert-card p-8 md:p-14 mb-8">
             <div class="text-center mb-8">
-                <h1 class="text-4xl font-bold text-gray-800 mb-4">
-                    🎓 Certificado de Conclusão
-                </h1>
-                <p class="text-gray-600">
-                    Filantropia DeiviTech - Conhecimento que Transforma Vidas
+                <div class="cert-bg text-white p-6 md:p-8 rounded-xl mb-6">
+                    <i class="fas fa-cross text-5xl mb-4 cross-icon"></i>
+                    <h2 class="text-3xl md:text-4xl font-bold">CERTIFICADO</h2>
+                    <p class="text-lg md:text-xl opacity-90 mt-2">DE CONCLUSÃO DE CURSO</p>
+                    <p class="text-sm opacity-75 mt-2">Filantropia DeiviTech</p>
+                </div>
+            </div>
+
+            <div class="text-center mb-8">
+                <p class="text-gray-600 mb-4 text-lg">Certificamos que</p>
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2" id="student-name">
+                    [Seu Nome]
+                </h3>
+                <p class="text-gray-600 mb-2">concluiu com êxito o curso/tutoriais de</p>
+                <h4 class="text-2xl md:text-3xl font-bold text-green-600 mb-2" id="course-name">
+                    Desenvolvimento Web Completo
+                </h4>
+                <p class="text-gray-500 text-sm">
+                    Demonstrando competência em HTML5, CSS3, JavaScript e desenvolvimento de aplicações web modernas.
                 </p>
             </div>
 
-            <!-- Certificate -->
-            <div class="certificate-card p-12 mb-8">
-                <div class="text-center mb-8">
-                    <div class="certificate-bg text-white p-6 rounded-lg mb-6">
-                        <i class="fas fa-graduation-cap text-6xl mb-4"></i>
-                        <h2 class="text-3xl font-bold">CERTIFICADO</h2>
-                        <p class="text-xl opacity-90">DE CONCLUSÃO DE CURSO</p>
-                    </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="text-center bg-gray-50 p-4 rounded-xl">
+                    <p class="text-xs text-gray-400 mb-1">DATA DE CONCLUSÃO</p>
+                    <p class="font-bold text-lg text-gray-800" id="completion-date"></p>
                 </div>
-
-                <div class="text-center mb-8">
-                    <p class="text-lg text-gray-700 mb-4">Certificamos que</p>
-                    <h3 class="text-3xl font-bold text-gray-800 mb-4" id="student-name">[Seu Nome]</h3>
-                    <p class="text-lg text-gray-700 mb-6">
-                        concluiu com êxito o curso/tutoriais de
-                    </p>
-                    <h4 class="text-2xl font-bold text-green-600 mb-6" id="course-name">
-                        Desenvolvimento Web Completo
-                    </h4>
-                    <p class="text-gray-600 mb-8">
-                        Demonstrando competência em HTML5, CSS3, JavaScript e desenvolvimento de aplicações web modernas.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-                    <div class="text-center">
-                        <p class="text-sm text-gray-500 mb-2">Data de Conclusão</p>
-                        <p class="font-bold text-lg" id="completion-date">
-                            <?php echo date('d/m/Y'); ?>
-                        </p>
-                    </div>
-                    <div class="text-center">
-                        <p class="text-sm text-gray-500 mb-2">Carga Horária</p>
-                        <p class="font-bold text-lg">40 horas</p>
-                    </div>
-                </div>
-
-                <div class="signature-line"></div>
-                <div class="text-center">
-                    <p class="text-sm text-gray-500 mb-2">Deivison Santana</p>
-                    <p class="text-sm text-gray-500">Fundador - Filantropia DeiviTech</p>
+                <div class="text-center bg-gray-50 p-4 rounded-xl">
+                    <p class="text-xs text-gray-400 mb-1">CARGA HORÁRIA</p>
+                    <p class="font-bold text-lg text-gray-800">40 horas</p>
                 </div>
             </div>
 
-            <!-- Actions -->
-            <div class="text-center space-y-4">
-                <button onclick="generatePDF()" class="bg-green-500 hover:bg-green-600 text-white px-8 py-3 rounded-lg font-bold transition-all">
-                    <i class="fas fa-download mr-2"></i>Baixar Certificado (PDF)
-                </button>
-
-                <div class="flex justify-center space-x-4">
-                    <button onclick="shareCertificate()" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-bold transition-all">
-                        <i class="fas fa-share mr-2"></i>Compartilhar
-                    </button>
-                    <a href="index.html" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2 rounded-lg font-bold transition-all">
-                        <i class="fas fa-home mr-2"></i>Voltar ao Site
-                    </a>
-                </div>
+            <div class="signature-line"></div>
+            <div class="text-center mt-2">
+                <p class="font-bold text-gray-800">Deivison Santana</p>
+                <p class="text-sm text-gray-500">Fundador — Filantropia DeiviTech</p>
             </div>
 
-            <!-- Info -->
-            <div class="mt-12 bg-blue-50 p-6 rounded-lg">
-                <h3 class="text-xl font-bold text-blue-800 mb-4">
-                    <i class="fas fa-info-circle mr-2"></i>Como Obter seu Certificado
-                </h3>
-                <ul class="text-blue-700 space-y-2">
-                    <li>✅ Complete todos os tutoriais da seção escolhida</li>
-                    <li>✅ Execute os projetos práticos</li>
-                    <li>✅ Entre em contato via WhatsApp para validação</li>
-                    <li>✅ Receba seu certificado personalizado</li>
-                </ul>
-                <div class="mt-4">
-                    <a href="https://wa.me/5575981231019?text=Olá! Completei os tutoriais e gostaria de meu certificado 🎓" target="_blank"
-                       class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg font-bold transition-all inline-block">
-                        <i class="fab fa-whatsapp mr-2"></i>Solicitar Certificado
-                    </a>
+            <!-- Badge -->
+            <div class="mt-8 text-center">
+                <div class="inline-flex items-center gap-2 badge px-6 py-3 rounded-full">
+                    <i class="fas fa-check-circle text-green-500"></i>
+                    <span class="text-sm font-bold text-yellow-300">Certificado Gratuito — Conhecimento Livre</span>
                 </div>
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+            <button onclick="generatePDF()" class="btn-primary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2">
+                <i class="fas fa-download"></i> Baixar PDF
+            </button>
+            <button onclick="shareCertificate()" class="btn-secondary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2">
+                <i class="fas fa-share-alt"></i> Compartilhar
+            </button>
+            <a href="index.html" class="btn-secondary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 text-center">
+                <i class="fas fa-home"></i> Voltar ao Site
+            </a>
+        </div>
+
+        <!-- How to Get -->
+        <div class="bg-gray-800/50 p-8 rounded-2xl border border-gray-700/50">
+            <h3 class="text-xl font-bold mb-4 text-yellow-300">
+                <i class="fas fa-info-circle mr-2"></i> Como Obter seu Certificado
+            </h3>
+            <ul class="text-gray-300 space-y-2 mb-6">
+                <li class="flex items-start gap-2">
+                    <i class="fas fa-check text-green-400 mt-1"></i>
+                    <span>Complete todos os tutoriais da seção escolhida</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fas fa-check text-green-400 mt-1"></i>
+                    <span>Execute os projetos práticos incluídos nos tutoriais</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fas fa-check text-green-400 mt-1"></i>
+                    <span>Entre em contato via WhatsApp para validação</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fas fa-check text-green-400 mt-1"></i>
+                    <span>Receba seu certificado personalizado — 100% gratuito</span>
+                </li>
+            </ul>
+            <a href="https://wa.me/5575981231019?text=Olá! Completei os tutoriais e gostaria de meu certificado 🎓" target="_blank"
+               class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-full font-bold transition-all">
+                <i class="fab fa-whatsapp"></i> Solicitar Certificado
+            </a>
+        </div>
+
+        <!-- Contact -->
+        <div class="mt-8 text-center glass-card p-6 rounded-2xl">
+            <p class="text-gray-400 mb-2">Dúvidas? Precisa de ajuda?</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center text-sm">
+                <a href="https://wa.me/5575981231019" target="_blank" class="text-green-400 hover:text-green-300">
+                    <i class="fab fa-whatsapp mr-1"></i> (75) 98123-1019
+                </a>
+                <span class="text-gray-600">|</span>
+                <a href="mailto:deivilsantana@outlook.com" class="text-blue-400 hover:text-blue-300">
+                    <i class="fas fa-envelope mr-1"></i> deivilsantana@outlook.com
+                </a>
             </div>
         </div>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script>
-        // Get URL parameters for personalization
+        // Set date
+        document.getElementById('completion-date').textContent = new Date().toLocaleDateString('pt-BR');
+
+        // URL params for personalization
         const urlParams = new URLSearchParams(window.location.search);
         const name = urlParams.get('name') || '[Seu Nome]';
         const course = urlParams.get('course') || 'Desenvolvimento Web Completo';
-
         document.getElementById('student-name').textContent = decodeURIComponent(name);
         document.getElementById('course-name').textContent = decodeURIComponent(course);
 
         function generatePDF() {
             const { jsPDF } = window.jspdf;
             const doc = new jsPDF();
-
-            // Certificate content
-            doc.setFontSize(24);
-            doc.text('CERTIFICADO DE CONCLUSÃO', 105, 30, { align: 'center' });
-
+            doc.setFillColor(15, 23, 42);
+            doc.rect(0, 0, 210, 297, 'F');
+            doc.setFillColor(16, 185, 129);
+            doc.rect(0, 0, 210, 6, 'F');
+            doc.setFillColor(251, 191, 36);
+            doc.rect(0, 291, 210, 6, 'F');
+            doc.setFontSize(28);
+            doc.setTextColor(255,255,255);
+            doc.text('CERTIFICADO', 105, 35, { align: 'center' });
             doc.setFontSize(16);
-            doc.text('Filantropia DeiviTech', 105, 50, { align: 'center' });
-
+            doc.setTextColor(167, 139, 250);
+            doc.text('Filantropia DeiviTech', 105, 55, { align: 'center' });
             doc.setFontSize(14);
-            doc.text('Certificamos que', 105, 80, { align: 'center' });
-
-            doc.setFontSize(18);
-            doc.text(decodeURIComponent(name), 105, 100, { align: 'center' });
-
+            doc.setTextColor(200,200,200);
+            doc.text('Certificamos que', 105, 85, { align: 'center' });
+            doc.setFontSize(22);
+            doc.setTextColor(255,255,255);
+            doc.text(decodeURIComponent(name), 105, 108, { align: 'center' });
             doc.setFontSize(14);
-            doc.text('concluiu com êxito o curso de', 105, 120, { align: 'center' });
-            doc.text(decodeURIComponent(course), 105, 135, { align: 'center' });
-
+            doc.setTextColor(200,200,200);
+            doc.text('concluiu com êxito o curso de', 105, 128, { align: 'center' });
+            doc.setTextColor(52, 211, 153);
+            doc.text(decodeURIComponent(course), 105, 145, { align: 'center' });
             doc.setFontSize(12);
-            doc.text('Data: ' + new Date().toLocaleDateString('pt-BR'), 105, 160, { align: 'center' });
-
-            // Save the PDF
+            doc.setTextColor(150,150,150);
+            doc.text('Data: ' + new Date().toLocaleDateString('pt-BR'), 105, 170, { align: 'center' });
+            doc.text('Carga Horária: 40 horas', 105, 185, { align: 'center' });
+            doc.setFontSize(10);
+            doc.setTextColor(120,120,120);
+            doc.text('Deivison Santana — Fundador Filantropia DeiviTech', 105, 210, { align: 'center' });
+            doc.text('Conhecimento Livre • Código Aberto • Fé e Propósito', 105, 225, { align: 'center' });
             doc.save('certificado-filantropia-deivitech.pdf');
         }
 
         function shareCertificate() {
             const url = window.location.href;
-            const text = `Acabei de concluir um curso na Filantropia DeiviTech! 🎓 ${url}`;
-
+            const text = '🎓 Acabei de receber meu certificado da Filantropia DeiviTech! Conhecimento livre e gratuito para todos! ' + url;
             if (navigator.share) {
-                navigator.share({
-                    title: 'Certificado Filantropia DeiviTech',
-                    text: text,
-                    url: url
-                });
+                navigator.share({ title: 'Certificado Filantropia DeiviTech', text, url });
             } else {
-                navigator.clipboard.writeText(text).then(() => {
-                    alert('Link copiado para compartilhar!');
-                });
+                navigator.clipboard.writeText(text).then(() => alert('Link copiado para compartilhar!'));
             }
         }
     </script>
