@@ -8,13 +8,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
-        .cert-bg { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 30%, #065f46 70%, #047857 100%); }
-        .cert-card { background: white; border-radius: 24px; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25), 0 0 60px rgba(16,185,129,0.15); position: relative; overflow: hidden; }
-        .cert-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, #10b981, #34d399, #10b981); }
-        .cert-card::after { content: ''; position: absolute; top: 12px; left: 12px; right: 12px; bottom: 12px; border: 2px solid rgba(16,185,129,0.15); border-radius: 18px; pointer-events: none; }
-        .signature-line { border-bottom: 2px solid #10b981; width: 180px; margin: 24px auto 0; }
-        .btn-primary { background: linear-gradient(135deg, #10b981, #059669); transition: all 0.3s ease; }
-        .btn-primary:hover { background: linear-gradient(135deg, #34d399, #10b981); transform: scale(1.03); }
+        .cert-bg { background: linear-gradient(135deg, #07070c 0%, #1a1030 35%, #2a1a4a 75%, #3b2a6b 100%); }
+        .cert-card { background: white; border-radius: 24px; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25), 0 0 60px rgba(160,107,255,0.15); position: relative; overflow: hidden; }
+        .cert-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, #a06bff, #c9a6ff, #a06bff); }
+        .cert-card::after { content: ''; position: absolute; top: 12px; left: 12px; right: 12px; bottom: 12px; border: 2px solid rgba(160,107,255,0.15); border-radius: 18px; pointer-events: none; }
+        .signature-line { border-bottom: 2px solid #a06bff; width: 180px; margin: 24px auto 0; }
+        .btn-primary { background: linear-gradient(135deg, #a06bff, #7c3aed); transition: all 0.3s ease; }
+        .btn-primary:hover { background: linear-gradient(135deg, #c9a6ff, #a06bff); transform: scale(1.03); }
         .btn-secondary { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); transition: all 0.3s ease; }
         .btn-secondary:hover { background: rgba(255,255,255,0.2); transform: scale(1.03); }
         .section-muted { color: #94a3b8; }
@@ -23,13 +23,13 @@
 <body class="bg-gray-950 min-h-screen flex items-center justify-center p-4 antialiased">
     <div class="w-full max-w-3xl mx-auto">
         <div class="text-center mb-8">
-            <a href="index.html" class="inline-flex items-center gap-2 text-gray-400 hover:text-green-400 transition-colors mb-6"><i class="fas fa-arrow-left"></i> Voltar ao site</a>
-            <h1 class="text-4xl md:text-5xl font-bold text-white mb-2">🎓 Certificado</h1>
+            <a href="index.html" class="inline-flex items-center gap-2 text-gray-400 hover:text-purple-400 transition-colors mb-6"><i class="fas fa-arrow-left"></i> Voltar ao site</a>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-200 mb-2">🎓 Certificado</h1>
             <p class="section-muted">Filantropia DeiviTech — Gratuito e para Todos</p>
         </div>
         <div class="cert-card p-8 md:p-14 mb-8">
             <div class="text-center">
-                <div class="cert-bg text-white p-6 md:p-8 rounded-xl mb-6">
+                <div class="cert-bg text-gray-200 p-6 md:p-8 rounded-xl mb-6">
                     <h2 class="text-3xl md:text-4xl font-bold">CERTIFICADO</h2>
                     <p class="text-lg md:text-xl opacity-90 mt-2">DE CONCLUSÃO DE CURSO</p>
                     <p class="text-sm opacity-75 mt-2">Filantropia DeiviTech</p>
@@ -39,36 +39,36 @@
                 <p class="text-gray-600 mb-4 text-lg">Certificamos que</p>
                 <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2" id="student-name">[Seu Nome]</h3>
                 <p class="text-gray-600 mb-2">concluiu com êxito o curso de</p>
-                <h4 class="text-2xl md:text-3xl font-bold text-green-600 mb-2" id="course-name">Desenvolvimento Web Completo</h4>
+                <h4 class="text-2xl md:text-3xl font-bold text-purple-600 mb-2" id="course-name">Desenvolvimento Web Completo</h4>
                 <p class="text-gray-500 text-sm">Demonstrando competência em HTML5, CSS3, JavaScript e desenvolvimento web moderno.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                <div class="text-center bg-gray-50 p-4 rounded-xl"><p class="text-xs text-gray-400 mb-1">DATA DE CONCLUSÃO</p><p class="font-bold text-lg text-gray-800" id="completion-date"></p></div>
-                <div class="text-center bg-gray-50 p-4 rounded-xl"><p class="text-xs text-gray-400 mb-1">CARGA HORÁRIA</p><p class="font-bold text-lg text-gray-800">40 horas</p></div>
+                <div class="text-center bg-gray-800/60 border border-white/10 p-4 rounded-xl"><p class="text-xs text-gray-400 mb-1">DATA DE CONCLUSÃO</p><p class="font-bold text-lg text-gray-100" id="completion-date"></p></div>
+                <div class="text-center bg-gray-800/60 border border-white/10 p-4 rounded-xl"><p class="text-xs text-gray-400 mb-1">CARGA HORÁRIA</p><p class="font-bold text-lg text-gray-100">40 horas</p></div>
             </div>
             <div class="signature-line"></div>
             <div class="text-center mt-2"><p class="font-bold text-gray-800">Deivison Santana</p><p class="text-sm text-gray-500">Fundador — Filantropia DeiviTech</p></div>
-            <div class="mt-8 text-center"><div class="inline-flex items-center gap-2 bg-green-50 px-6 py-3 rounded-full border border-green-200"><i class="fas fa-check-circle text-green-500"></i><span class="text-sm font-bold text-green-700">Certificado Gratuito — Conhecimento Livre</span></div></div>
+            <div class="mt-8 text-center"><div class="inline-flex items-center gap-2 bg-purple-900/40 px-6 py-3 rounded-full border border-purple-500/40"><i class="fas fa-check-circle text-purple-500"></i><span class="text-sm font-bold text-purple-700">Certificado Gratuito — Conhecimento Livre</span></div></div>
         </div>
         <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <button onclick="generatePDF()" class="btn-primary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2"><i class="fas fa-download"></i> Baixar PDF</button>
-            <button onclick="shareCertificate()" class="btn-secondary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2"><i class="fas fa-share-alt"></i> Compartilhar</button>
-            <a href="index.html" class="btn-secondary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2"><i class="fas fa-home"></i> Voltar ao Site</a>
+            <button onclick="shareCertificate()" class="btn-secondary text-gray-200 px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2"><i class="fas fa-share-alt"></i> Compartilhar</button>
+            <a href="index.html" class="btn-secondary text-gray-200 px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2"><i class="fas fa-home"></i> Voltar ao Site</a>
         </div>
         <div class="bg-gray-800/50 p-8 rounded-2xl border border-gray-700/50">
             <h3 class="text-xl font-bold mb-4 text-yellow-300"><i class="fas fa-info-circle mr-2"></i> Como Obter seu Certificado</h3>
             <ul class="text-gray-300 space-y-2 mb-6">
-                <li class="flex items-start gap-2"><i class="fas fa-check text-green-400 mt-1"></i><span>Complete todos os tutoriais da seção escolhida</span></li>
-                <li class="flex items-start gap-2"><i class="fas fa-check text-green-400 mt-1"></i><span>Execute os projetos práticos incluídos nos tutoriais</span></li>
-                <li class="flex items-start gap-2"><i class="fas fa-check text-green-400 mt-1"></i><span>Entre em contato via WhatsApp para validação</span></li>
-                <li class="flex items-start gap-2"><i class="fas fa-check text-green-400 mt-1"></i><span>Receba seu certificado personalizado — 100% gratuito</span></li>
+                <li class="flex items-start gap-2"><i class="fas fa-check text-purple-400 mt-1"></i><span>Complete todos os tutoriais da seção escolhida</span></li>
+                <li class="flex items-start gap-2"><i class="fas fa-check text-purple-400 mt-1"></i><span>Execute os projetos práticos incluídos nos tutoriais</span></li>
+                <li class="flex items-start gap-2"><i class="fas fa-check text-purple-400 mt-1"></i><span>Entre em contato via WhatsApp para validação</span></li>
+                <li class="flex items-start gap-2"><i class="fas fa-check text-purple-400 mt-1"></i><span>Receba seu certificado personalizado — 100% gratuito</span></li>
             </ul>
-            <a href="https://wa.me/5575981231019?text=Olá! Completei os tutoriais e gostaria de meu certificado 🎓" target="_blank" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-full font-bold transition-all"><i class="fab fa-whatsapp"></i> Solicitar Certificado</a>
+            <a href="https://wa.me/5575981231019?text=Olá! Completei os tutoriais e gostaria de meu certificado 🎓" target="_blank" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-gray-200 px-6 py-3 rounded-full font-bold transition-all"><i class="fab fa-whatsapp"></i> Solicitar Certificado</a>
         </div>
         <div class="mt-8 text-center bg-gray-800/30 p-6 rounded-2xl border border-gray-700/30">
             <p class="section-muted mb-2">Dúvidas? Precisa de ajuda?</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center text-sm">
-                <a href="https://wa.me/5575981231019" target="_blank" class="text-green-400 hover:text-green-300"><i class="fab fa-whatsapp mr-1"></i> (75) 98123-1019</a>
+                <a href="https://wa.me/5575981231019" target="_blank" class="text-purple-400 hover:text-purple-300"><i class="fab fa-whatsapp mr-1"></i> (75) 98123-1019</a>
                 <span class="text-gray-600">|</span>
                 <a href="mailto:deivilsantana@outlook.com" class="text-blue-400 hover:text-blue-300"><i class="fas fa-envelope mr-1"></i> deivilsantana@outlook.com</a>
             </div>
