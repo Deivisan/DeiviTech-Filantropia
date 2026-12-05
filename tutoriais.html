@@ -9,10 +9,10 @@
     <style>
         * { scroll-behavior: smooth; }
         body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
-        .hero-gradient { background: linear-gradient(135deg, #0b1220 0%, #122844 35%, #05401f 75%, #075a29 100%); }
+        .hero-gradient { background: linear-gradient(135deg, #07070c 0%, #1a1030 45%, #2a1a4a 100%); }
         .glass-card { background: rgba(15,23,42,0.6); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.08); }
-        .glass-card:hover { background: rgba(15,23,42,0.75); border-color: rgba(16,185,129,0.35); transform: translateY(-4px); }
-        .gradient-text { background: linear-gradient(90deg, #34d399, #10b981); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass-card:hover { background: rgba(15,23,42,0.75); border-color: rgba(160,107,255,0.35); transform: translateY(-4px); }
+        .gradient-text { background: linear-gradient(90deg, #c9a6ff, #a06bff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
         .section-title { color: #e5e7eb; }
         .section-body { color: #cbd5e1; }
         .section-muted { color: #94a3b8; }
@@ -21,25 +21,25 @@
         .code-block { background: #0d1117; border: 1px solid #30363d; border-radius: 12px; padding: 16px 20px; font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 14px; line-height: 1.6; overflow-x: auto; color: #c9d1d9; position: relative; }
         .copy-btn { position: absolute; top: 8px; right: 8px; background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 6px; cursor: pointer; font-size: 12px; transition: all 0.2s ease; }
         .copy-btn:hover { background: rgba(255,255,255,0.2); }
-        .section-divider { width: 72px; height: 3px; background: linear-gradient(90deg, #10b981, #34d399); margin: 0 auto; border-radius: 2px; }
-        .badge { background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); color: #6ee7b7; }
-        .btn-primary { background: linear-gradient(135deg, #10b981, #059669); transition: all 0.3s ease; }
-        .btn-primary:hover { background: linear-gradient(135deg, #34d399, #10b981); }
+        .section-divider { width: 72px; height: 3px; background: linear-gradient(90deg, #a06bff, #c9a6ff); margin: 0 auto; border-radius: 2px; }
+        .badge { background: rgba(160,107,255,0.1); border: 1px solid rgba(160,107,255,0.25); color: #d6c2ff; }
+        .btn-primary { background: linear-gradient(135deg, #a06bff, #7c3aed); transition: all 0.3s ease; }
+        .btn-primary:hover { background: linear-gradient(135deg, #c9a6ff, #a06bff); }
         .level-badge { display: inline-block; padding: 4px 12px; border-radius: 9999px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-        .level-beginner { background: rgba(34,197,94,0.2); color: #4ade80; border: 1px solid rgba(34,197,94,0.4); }
+        .level-beginner { background: rgba(160,107,255,0.2); color: #c9a6ff; border: 1px solid rgba(160,107,255,0.4); }
         .level-intermediate { background: rgba(251,191,36,0.2); color: #fbbf24; border: 1px solid rgba(251,191,36,0.4); }
     </style>
 </head>
-<body class="bg-gray-950 text-white antialiased">
+<body class="bg-gray-950 text-gray-200 antialiased">
 <nav class="fixed w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800/40">
     <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="index.html" class="text-2xl font-bold tracking-tight text-white">Filantropia <span class="gradient-text">DeiviTech</span></a>
+        <a href="index.html" class="text-2xl font-bold tracking-tight text-gray-200">Filantropia <span class="gradient-text">DeiviTech</span></a>
         <div class="hidden md:flex space-x-6 text-sm font-medium">
-            <a href="index.html" class="section-body hover:text-green-400 pb-1">Início</a>
-            <a href="projetos.html" class="section-body hover:text-green-400 pb-1">Projetos</a>
-            <a href="tutoriais.html" class="text-green-400 border-b-2 border-green-400 pb-1">Tutoriais</a>
-            <a href="parcerias.html" class="section-body hover:text-green-400 pb-1">Parcerias</a>
-            <a href="comunidade.html" class="section-body hover:text-green-400 pb-1">Comunidade</a>
+            <a href="index.html" class="section-body hover:text-purple-400 pb-1">Início</a>
+            <a href="projetos.html" class="section-body hover:text-purple-400 pb-1">Projetos</a>
+            <a href="tutoriais.html" class="text-purple-400 border-b-2 border-purple-400 pb-1">Tutoriais</a>
+            <a href="parcerias.html" class="section-body hover:text-purple-400 pb-1">Parcerias</a>
+            <a href="comunidade.html" class="section-body hover:text-purple-400 pb-1">Comunidade</a>
         </div>
         <a href="https://wa.me/5575981231019?text=Olá! Gostaria de ajuda com os tutoriais 🙏" target="_blank" class="btn-primary text-white px-5 py-2 rounded-full text-sm font-bold inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i><span class="hidden sm:inline">Fale Conosco</span></a>
     </div>
@@ -48,12 +48,12 @@
     <div class="container mx-auto px-6 relative z-10">
         <div class="text-center">
             <div class="badge inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6"><i class="fas fa-graduation-cap"></i> Centro de Aprendizado Gratuito</div>
-            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-white">Aprenda <span class="gradient-text">Sem Pagar Nada</span></h1>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-gray-200">Aprenda <span class="gradient-text">Sem Pagar Nada</span></h1>
             <p class="text-xl section-body mb-3 max-w-3xl mx-auto">Tutoriais completos de HTML, CSS, JavaScript e Python — do zero ao primeiro projeto.</p>
             <p class="text-lg section-muted mb-10 max-w-2xl mx-auto">Voluntariado de ensino, feito com propósito e cuidado.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="https://wa.me/5575981231019?text=Olá! Quero aprender com os tutoriais! 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2"><i class="fas fa-hands-helping"></i> Quero Ajuda para Aprender</a>
-                <a href="#tutoriais" class="glass-card text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-book-open"></i> Começar os Estudos</a>
+                <a href="#tutoriais" class="glass-card text-gray-200 px-8 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-book-open"></i> Começar os Estudos</a>
             </div>
         </div>
     </div>
@@ -79,7 +79,7 @@
   &lt;footer&gt;...&lt;/footer&gt;
 &lt;/body&gt;
 &lt;/html&gt;</pre></div></div>
-                <div class="flex flex-wrap gap-3"><a href="https://wa.me/5575981231019?text=Olá! Quero o tutorial de HTML5 completo 🙏" target="_blank" class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Material</a></div>
+                <div class="flex flex-wrap gap-3"><a href="https://wa.me/5575981231019?text=Olá! Quero o tutorial de HTML5 completo 🙏" target="_blank" class="bg-orange-500 hover:bg-orange-600 text-gray-200 px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Material</a></div>
             </div>
             <div class="tutorial-card glass-card p-8 rounded-2xl">
                 <div class="flex items-center justify-between mb-4">
@@ -94,7 +94,7 @@
       minmax(280px, 1fr));
   gap: 24px;
 }</pre></div></div>
-                <div class="flex flex-wrap gap-3"><a href="https://wa.me/5575981231019?text=Olá! Quero o tutorial de CSS3 completo 🙏" target="_blank" class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Material</a></div>
+                <div class="flex flex-wrap gap-3"><a href="https://wa.me/5575981231019?text=Olá! Quero o tutorial de CSS3 completo 🙏" target="_blank" class="bg-blue-500 hover:bg-blue-600 text-gray-200 px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Material</a></div>
             </div>
             <div class="tutorial-card glass-card p-8 rounded-2xl">
                 <div class="flex items-center justify-between mb-4">
@@ -117,7 +117,7 @@
             </div>
             <div class="tutorial-card glass-card p-8 rounded-2xl">
                 <div class="flex items-center justify-between mb-4">
-                    <div class="flex items-center gap-3"><div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center"><i class="fab fa-python text-2xl text-green-400"></i></div><h3 class="text-2xl font-bold">Python Prático</h3></div>
+                    <div class="flex items-center gap-3"><div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center"><i class="fab fa-python text-2xl text-purple-400"></i></div><h3 class="text-2xl font-bold">Python Prático</h3></div>
                     <span class="level-badge level-beginner">Iniciante</span>
                 </div>
                 <p class="section-muted mb-6">Lógica, scripts, automação e pequenos projetos úteis.</p>
@@ -126,7 +126,7 @@
 pasta = Path('./arquivos')
 for c in pasta.rglob('*.txt'):
     print(c.name)</pre></div></div>
-                <div class="flex flex-wrap gap-3"><a href="https://wa.me/5575981231019?text=Olá! Quero o tutorial de Python prático 🙏" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Material</a></div>
+                <div class="flex flex-wrap gap-3"><a href="https://wa.me/5575981231019?text=Olá! Quero o tutorial de Python prático 🙏" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-5 py-3 rounded-full font-bold text-sm inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Material</a></div>
             </div>
         </div>
     </div>
@@ -140,9 +140,9 @@ for c in pasta.rglob('*.txt'):
             <p class="text-lg section-muted mt-6 max-w-3xl mx-auto">Os tutoriais são o primeiro passo. Se precisar de explicação extra, revisão de código ou direcionamento pessoal — estou disponível para conversar.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-comments text-2xl text-yellow-400"></i></div><h3 class="text-xl font-bold mb-2">Dúvidas Rápidas</h3><p class="section-muted text-sm mb-3">Respondo pelo WhatsApp sem custo.</p><a href="https://wa.me/5575981231019" target="_blank" class="text-green-400 font-bold text-sm">Falar no WhatsApp →</a></div>
-            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-project-diagram text-2xl text-blue-400"></i></div><h3 class="text-xl font-bold mb-2">Revisão de Código</h3><p class="section-muted text-sm mb-3">Envie seu código que eu ajudo a melhorar.</p><a href="https://wa.me/5575981231019" target="_blank" class="text-green-400 font-bold text-sm">Pedir Revisão →</a></div>
-            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-map-signs text-2xl text-purple-400"></i></div><h3 class="text-xl font-bold mb-2">Direcionamento</h3><p class="section-muted text-sm mb-3">Guia inicial de estudo personalizado.</p><a href="https://wa.me/5575981231019" target="_blank" class="text-green-400 font-bold text-sm">Pedir Guia →</a></div>
+            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-comments text-2xl text-yellow-400"></i></div><h3 class="text-xl font-bold mb-2">Dúvidas Rápidas</h3><p class="section-muted text-sm mb-3">Respondo pelo WhatsApp sem custo.</p><a href="https://wa.me/5575981231019" target="_blank" class="text-purple-400 font-bold text-sm">Falar no WhatsApp →</a></div>
+            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-project-diagram text-2xl text-blue-400"></i></div><h3 class="text-xl font-bold mb-2">Revisão de Código</h3><p class="section-muted text-sm mb-3">Envie seu código que eu ajudo a melhorar.</p><a href="https://wa.me/5575981231019" target="_blank" class="text-purple-400 font-bold text-sm">Pedir Revisão →</a></div>
+            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-map-signs text-2xl text-purple-400"></i></div><h3 class="text-xl font-bold mb-2">Direcionamento</h3><p class="section-muted text-sm mb-3">Guia inicial de estudo personalizado.</p><a href="https://wa.me/5575981231019" target="_blank" class="text-purple-400 font-bold text-sm">Pedir Guia →</a></div>
         </div>
     </div>
 </section>
@@ -153,7 +153,7 @@ for c in pasta.rglob('*.txt'):
             <p class="text-lg section-muted mb-8 max-w-2xl mx-auto">Se você está começando e se sente perdido, mande uma mensagem. Vou indicar o melhor caminho.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="https://wa.me/5575981231019?text=Olá! Quero ajuda para começar na programação 🙏" target="_blank" class="btn-primary text-white px-10 py-4 rounded-full font-bold inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Pedir Ajuda para Aprender</a>
-                <a href="mailto:deivilsantana@outlook.com" class="glass-card text-white px-10 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-envelope"></i> Enviar Email</a>
+                <a href="mailto:deivilsantana@outlook.com" class="glass-card text-gray-200 px-10 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-envelope"></i> Enviar Email</a>
             </div>
         </div>
     </div>
@@ -161,9 +161,9 @@ for c in pasta.rglob('*.txt'):
 <footer class="bg-gray-950 py-12 border-t border-gray-800">
     <div class="container mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
-            <div><h3 class="text-2xl font-bold mb-4 text-white">Filantropia <span class="gradient-text">DeiviTech</span></h3><p class="section-muted text-sm leading-relaxed">Conhecimento livre e tecnologia a serviço das pessoas.</p></div>
-            <div><h4 class="font-bold text-gray-300 mb-4">Links</h4><ul class="space-y-2 text-sm section-muted"><li><a href="index.html" class="hover:text-green-400 transition-colors">Início</a></li><li><a href="projetos.html" class="hover:text-green-400 transition-colors">Projetos</a></li><li><a href="tutoriais.html" class="hover:text-green-400 transition-colors">Tutoriais</a></li><li><a href="parcerias.html" class="hover:text-green-400 transition-colors">Parcerias</a></li><li><a href="comunidade.html" class="hover:text-green-400 transition-colors">Comunidade</a></li></ul></div>
-            <div><h4 class="font-bold text-gray-300 mb-4">Contato</h4><ul class="space-y-3 text-sm"><li><a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 section-muted hover:text-green-400"><i class="fab fa-whatsapp text-green-500"></i> (75) 98123-1019</a></li><li><a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 section-muted hover:text-blue-400"><i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com</a></li></ul></div>
+            <div><h3 class="text-2xl font-bold mb-4 text-gray-200">Filantropia <span class="gradient-text">DeiviTech</span></h3><p class="section-muted text-sm leading-relaxed">Conhecimento livre e tecnologia a serviço das pessoas.</p></div>
+            <div><h4 class="font-bold text-gray-300 mb-4">Links</h4><ul class="space-y-2 text-sm section-muted"><li><a href="index.html" class="hover:text-purple-400 transition-colors">Início</a></li><li><a href="projetos.html" class="hover:text-purple-400 transition-colors">Projetos</a></li><li><a href="tutoriais.html" class="hover:text-purple-400 transition-colors">Tutoriais</a></li><li><a href="parcerias.html" class="hover:text-purple-400 transition-colors">Parcerias</a></li><li><a href="comunidade.html" class="hover:text-purple-400 transition-colors">Comunidade</a></li></ul></div>
+            <div><h4 class="font-bold text-gray-300 mb-4">Contato</h4><ul class="space-y-3 text-sm"><li><a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 section-muted hover:text-purple-400"><i class="fab fa-whatsapp text-purple-500"></i> (75) 98123-1019</a></li><li><a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 section-muted hover:text-blue-400"><i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com</a></li></ul></div>
         </div>
         <div class="border-t border-gray-800 pt-8 text-center"><p class="section-muted text-sm">© 2025 Filantropia DeiviTech — <span class="text-yellow-400 font-semibold">propósito com integridade</span></p></div>
     </div>
