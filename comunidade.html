@@ -9,37 +9,37 @@
     <style>
         * { scroll-behavior: smooth; }
         body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
-        .hero-gradient { background: linear-gradient(135deg, #0b1220 0%, #122844 35%, #05401f 75%, #075a29 100%); }
+        .hero-gradient { background: linear-gradient(135deg, #07070c 0%, #1a1030 45%, #2a1a4a 100%); }
         .glass-card { background: rgba(15,23,42,0.6); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.08); }
-        .glass-card:hover { background: rgba(15,23,42,0.75); border-color: rgba(16,185,129,0.35); transform: translateY(-4px); }
-        .gradient-text { background: linear-gradient(90deg, #34d399, #10b981); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass-card:hover { background: rgba(15,23,42,0.75); border-color: rgba(160,107,255,0.35); transform: translateY(-4px); }
+        .gradient-text { background: linear-gradient(90deg, #c9a6ff, #a06bff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
         .section-title { color: #e5e7eb; }
         .section-body { color: #cbd5e1; }
         .section-muted { color: #94a3b8; }
         .service-card { transition: all 0.3s ease; position: relative; overflow: hidden; }
         .service-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px -12px rgba(0,0,0,0.35); }
-        .section-divider { width: 72px; height: 3px; background: linear-gradient(90deg, #10b981, #34d399); margin: 0 auto; border-radius: 2px; }
-        .badge { background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); color: #6ee7b7; }
-        .btn-primary { background: linear-gradient(135deg, #10b981, #059669); transition: all 0.3s ease; }
-        .btn-primary:hover { background: linear-gradient(135deg, #34d399, #10b981); }
+        .section-divider { width: 72px; height: 3px; background: linear-gradient(90deg, #a06bff, #c9a6ff); margin: 0 auto; border-radius: 2px; }
+        .badge { background: rgba(160,107,255,0.1); border: 1px solid rgba(160,107,255,0.25); color: #d6c2ff; }
+        .btn-primary { background: linear-gradient(135deg, #a06bff, #7c3aed); transition: all 0.3s ease; }
+        .btn-primary:hover { background: linear-gradient(135deg, #c9a6ff, #a06bff); }
         .volunteer-bg { background: linear-gradient(135deg, rgba(251,191,36,0.08), rgba(245,158,11,0.04)); border: 1px solid rgba(251,191,36,0.15); }
         .faith-border { border-left: 3px solid #fbbf24; }
         .form-input { background: rgba(15,23,42,0.8); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 12px 16px; border-radius: 12px; width: 100%; font-size: 15px; transition: border-color 0.3s ease; outline: none; font-family: inherit; }
-        .form-input:focus { border-color: rgba(16,185,129,0.5); }
+        .form-input:focus { border-color: rgba(160,107,255,0.5); }
         .form-input::placeholder { color: #64748b; }
         textarea.form-input { resize: vertical; min-height: 120px; }
     </style>
 </head>
-<body class="bg-gray-950 text-white antialiased">
+<body class="bg-gray-950 text-gray-200 antialiased">
 <nav class="fixed w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800/40">
     <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="index.html" class="text-2xl font-bold tracking-tight text-white">Filantropia <span class="gradient-text">DeiviTech</span></a>
+        <a href="index.html" class="text-2xl font-bold tracking-tight text-gray-200">Filantropia <span class="gradient-text">DeiviTech</span></a>
         <div class="hidden md:flex space-x-6 text-sm font-medium">
-            <a href="index.html" class="section-body hover:text-green-400 pb-1">Início</a>
-            <a href="projetos.html" class="section-body hover:text-green-400 pb-1">Projetos</a>
-            <a href="tutoriais.html" class="section-body hover:text-green-400 pb-1">Tutoriais</a>
-            <a href="parcerias.html" class="section-body hover:text-green-400 pb-1">Parcerias</a>
-            <a href="comunidade.html" class="text-green-400 border-b-2 border-green-400 pb-1">Comunidade</a>
+            <a href="index.html" class="section-body hover:text-purple-400 pb-1">Início</a>
+            <a href="projetos.html" class="section-body hover:text-purple-400 pb-1">Projetos</a>
+            <a href="tutoriais.html" class="section-body hover:text-purple-400 pb-1">Tutoriais</a>
+            <a href="parcerias.html" class="section-body hover:text-purple-400 pb-1">Parcerias</a>
+            <a href="comunidade.html" class="text-purple-400 border-b-2 border-purple-400 pb-1">Comunidade</a>
         </div>
         <a href="https://wa.me/5575981231019?text=Olá! Vim pelo site Filantropia DeiviTech 🙏" target="_blank" class="btn-primary text-white px-5 py-2 rounded-full text-sm font-bold inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i><span class="hidden sm:inline">Fale Conosco</span></a>
     </div>
@@ -48,12 +48,12 @@
     <div class="container mx-auto px-6 relative z-10">
         <div class="text-center">
             <div class="badge inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6"><i class="fas fa-users"></i> Juntos Somos Mais Fortes</div>
-            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-white">Comunidade <span class="gradient-text">Filantropia</span></h1>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-gray-200">Comunidade <span class="gradient-text">Filantropia</span></h1>
             <p class="text-xl section-body mb-4 max-w-3xl mx-auto">Conecte-se, tire dúvidas e faça parte de uma rede de apoio mútuo.</p>
-            <p class="text-lg section-muted mb-10 max-w-2xl mx-auto">Aqui ninguém está sozinho. Seja aprendendo, ensinando ou precisando de ajuda — <span class="text-green-400 font-semibold">você é bem-vindo</span>.</p>
+            <p class="text-lg section-muted mb-10 max-w-2xl mx-auto">Aqui ninguém está sozinho. Seja aprendendo, ensinando ou precisando de ajuda — <span class="text-purple-400 font-semibold">você é bem-vindo</span>.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="https://wa.me/5575981231019?text=Olá! Quero participar da comunidade 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2"><i class="fas fa-users"></i> Participar</a>
-                <a href="#ajuda" class="glass-card text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-hands-helping"></i> Preciso de Ajuda</a>
+                <a href="#ajuda" class="glass-card text-gray-200 px-8 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-hands-helping"></i> Preciso de Ajuda</a>
             </div>
         </div>
     </div>
@@ -64,11 +64,11 @@
             <div class="glass-card p-8 md:p-10 rounded-3xl">
                 <h2 class="text-3xl font-bold mb-6 section-title">Como Participar</h2>
                 <ul class="space-y-4 section-body">
-                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-green-400 mt-1"></i><span><strong class="text-white">Grupo de WhatsApp:</strong> Receba dicas, tutoriais e apoio diário</span></li>
-                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-green-400 mt-1"></i><span><strong class="text-white">Revisão de código:</strong> Envie seu projeto e receba feedback honesto</span></li>
-                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-green-400 mt-1"></i><span><strong class="text-white">Mentoria:</strong> Acompanhamento personalizado para iniciantes</span></li>
-                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-green-400 mt-1"></i><span><strong class="text-white">Projetos colaborativos:</strong> Contribua com projetos open source</span></li>
-                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-green-400 mt-1"></i><span><strong class="text-white">Compartilhe conhecimento:</strong> Ensine o que aprendeu</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Grupo de WhatsApp:</strong> Receba dicas, tutoriais e apoio diário</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Revisão de código:</strong> Envie seu projeto e receba feedback honesto</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Mentoria:</strong> Acompanhamento personalizado para iniciantes</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Projetos colaborativos:</strong> Contribua com projetos open source</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Compartilhe conhecimento:</strong> Ensine o que aprendeu</span></li>
                 </ul>
                 <div class="mt-8">
                     <a href="https://wa.me/5575981231019?text=Olá! Quero entrar no grupo da comunidade 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 w-full justify-center"><i class="fab fa-whatsapp"></i> Entrar no Grupo</a>
@@ -97,9 +97,9 @@
             <p class="text-lg section-muted mt-6 max-w-2xl mx-auto">Se você está enfrentando dificuldades com informática, está organizando uma obra social ou conhece alguém que precisa — não hesite em pedir ajuda.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-laptop text-2xl text-green-400"></i></div><h3 class="text-xl font-bold mb-2">Suporte Técnico</h3><p class="section-muted text-sm mb-3">Ajuda com computadores, redes e instalação de software.</p><a href="https://wa.me/5575981231019?text=Olá! Preciso de suporte técnico 🙏" target="_blank" class="text-green-400 font-bold text-sm">Solicitar →</a></div>
-            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-chalkboard text-2xl text-blue-400"></i></div><h3 class="text-xl font-bold mb-2">Aulas de Informática</h3><p class="section-muted text-sm mb-3">Aulas gratuitas para iniciantes e comunidades carentes.</p><a href="https://wa.me/5575981231019?text=Olá! Preciso de aulas de informática 🙏" target="_blank" class="text-green-400 font-bold text-sm">Solicitar →</a></div>
-            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-laptop-code text-2xl text-yellow-400"></i></div><h3 class="text-xl font-bold mb-2">Desenvolvimento Web</h3><p class="section-muted text-sm mb-3">Sites gratuitos para ONGs, igrejas e projetos sociais.</p><a href="https://wa.me/5575981231019?text=Olá! Preciso de um site para minha organização 🙏" target="_blank" class="text-green-400 font-bold text-sm">Solicitar →</a></div>
+            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-laptop text-2xl text-purple-400"></i></div><h3 class="text-xl font-bold mb-2">Suporte Técnico</h3><p class="section-muted text-sm mb-3">Ajuda com computadores, redes e instalação de software.</p><a href="https://wa.me/5575981231019?text=Olá! Preciso de suporte técnico 🙏" target="_blank" class="text-purple-400 font-bold text-sm">Solicitar →</a></div>
+            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-chalkboard text-2xl text-blue-400"></i></div><h3 class="text-xl font-bold mb-2">Aulas de Informática</h3><p class="section-muted text-sm mb-3">Aulas gratuitas para iniciantes e comunidades carentes.</p><a href="https://wa.me/5575981231019?text=Olá! Preciso de aulas de informática 🙏" target="_blank" class="text-purple-400 font-bold text-sm">Solicitar →</a></div>
+            <div class="glass-card p-6 rounded-2xl text-center"><div class="w-14 h-14 bg-yellow-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-laptop-code text-2xl text-yellow-400"></i></div><h3 class="text-xl font-bold mb-2">Desenvolvimento Web</h3><p class="section-muted text-sm mb-3">Sites gratuitos para ONGs, igrejas e projetos sociais.</p><a href="https://wa.me/5575981231019?text=Olá! Preciso de um site para minha organização 🙏" target="_blank" class="text-purple-400 font-bold text-sm">Solicitar →</a></div>
         </div>
     </div>
 </section>
@@ -111,7 +111,7 @@
             <p class="text-lg section-muted mb-8 max-w-2xl mx-auto">Cada pessoa que entra nesta comunidade fortalece nossa capacidade de ajudar.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="https://wa.me/5575981231019?text=Olá! Quero participar da comunidade 🙏" target="_blank" class="btn-primary text-white px-10 py-4 rounded-full font-bold inline-flex items-center gap-2"><i class="fab fa-whatsapp"></i> Entrar na Comunidade</a>
-                <a href="mailto:deivilsantana@outlook.com" class="glass-card text-white px-10 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-envelope"></i> Enviar Email</a>
+                <a href="mailto:deivilsantana@outlook.com" class="glass-card text-gray-200 px-10 py-4 rounded-full font-bold hover:bg-white/10 inline-flex items-center gap-2"><i class="fas fa-envelope"></i> Enviar Email</a>
             </div>
         </div>
     </div>
@@ -119,9 +119,9 @@
 <footer class="bg-gray-950 py-12 border-t border-gray-800">
     <div class="container mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
-            <div><h3 class="text-2xl font-bold mb-4 text-white">Filantropia <span class="gradient-text">DeiviTech</span></h3><p class="section-muted text-sm leading-relaxed">Conhecimento livre e tecnologia a serviço das pessoas.</p></div>
-            <div><h4 class="font-bold text-gray-300 mb-4">Links</h4><ul class="space-y-2 text-sm section-muted"><li><a href="index.html" class="hover:text-green-400 transition-colors">Início</a></li><li><a href="projetos.html" class="hover:text-green-400 transition-colors">Projetos</a></li><li><a href="tutoriais.html" class="hover:text-green-400 transition-colors">Tutoriais</a></li><li><a href="parcerias.html" class="hover:text-green-400 transition-colors">Parcerias</a></li><li><a href="comunidade.html" class="hover:text-green-400 transition-colors">Comunidade</a></li></ul></div>
-            <div><h4 class="font-bold text-gray-300 mb-4">Contato</h4><ul class="space-y-3 text-sm"><li><a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 section-muted hover:text-green-400"><i class="fab fa-whatsapp text-green-500"></i> (75) 98123-1019</a></li><li><a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 section-muted hover:text-blue-400"><i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com</a></li></ul></div>
+            <div><h3 class="text-2xl font-bold mb-4 text-gray-200">Filantropia <span class="gradient-text">DeiviTech</span></h3><p class="section-muted text-sm leading-relaxed">Conhecimento livre e tecnologia a serviço das pessoas.</p></div>
+            <div><h4 class="font-bold text-gray-300 mb-4">Links</h4><ul class="space-y-2 text-sm section-muted"><li><a href="index.html" class="hover:text-purple-400 transition-colors">Início</a></li><li><a href="projetos.html" class="hover:text-purple-400 transition-colors">Projetos</a></li><li><a href="tutoriais.html" class="hover:text-purple-400 transition-colors">Tutoriais</a></li><li><a href="parcerias.html" class="hover:text-purple-400 transition-colors">Parcerias</a></li><li><a href="comunidade.html" class="hover:text-purple-400 transition-colors">Comunidade</a></li></ul></div>
+            <div><h4 class="font-bold text-gray-300 mb-4">Contato</h4><ul class="space-y-3 text-sm"><li><a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 section-muted hover:text-purple-400"><i class="fab fa-whatsapp text-purple-500"></i> (75) 98123-1019</a></li><li><a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 section-muted hover:text-blue-400"><i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com</a></li></ul></div>
         </div>
         <div class="border-t border-gray-800 pt-8 text-center"><p class="section-muted text-sm">© 2025 Filantropia DeiviTech — <span class="text-yellow-400 font-semibold">propósito com integridade</span></p></div>
     </div>
