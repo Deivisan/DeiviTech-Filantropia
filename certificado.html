@@ -9,7 +9,7 @@
     <style>
         body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
         .cert-bg { background: linear-gradient(135deg, #07070c 0%, #1a1030 35%, #2a1a4a 75%, #3b2a6b 100%); }
-        .cert-card { background: white; border-radius: 24px; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25), 0 0 60px rgba(160,107,255,0.15); position: relative; overflow: hidden; }
+        .cert-card { background: linear-gradient(135deg, #12121f 0%, #1a1030 100%); border: 1px solid rgba(160,107,255,0.25); border-radius: 24px; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5), 0 0 60px rgba(160,107,255,0.15); position: relative; overflow: hidden; }
         .cert-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, #a06bff, #c9a6ff, #a06bff); }
         .cert-card::after { content: ''; position: absolute; top: 12px; left: 12px; right: 12px; bottom: 12px; border: 2px solid rgba(160,107,255,0.15); border-radius: 18px; pointer-events: none; }
         .signature-line { border-bottom: 2px solid #a06bff; width: 180px; margin: 24px auto 0; }
@@ -36,19 +36,19 @@
                 </div>
             </div>
             <div class="text-center mb-8">
-                <p class="text-gray-600 mb-4 text-lg">Certificamos que</p>
-                <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2" id="student-name">[Seu Nome]</h3>
-                <p class="text-gray-600 mb-2">concluiu com êxito o curso de</p>
-                <h4 class="text-2xl md:text-3xl font-bold text-purple-600 mb-2" id="course-name">Desenvolvimento Web Completo</h4>
-                <p class="text-gray-500 text-sm">Demonstrando competência em HTML5, CSS3, JavaScript e desenvolvimento web moderno.</p>
+                <p class="text-gray-300 mb-4 text-lg">Certificamos que</p>
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-100 mb-2" id="student-name">[Seu Nome]</h3>
+                <p class="text-gray-300 mb-2">concluiu com êxito o curso de</p>
+                <h4 class="text-2xl md:text-3xl font-bold text-purple-400 mb-2" id="course-name">Desenvolvimento Web Completo</h4>
+                <p class="text-gray-400 text-sm">Demonstrando competência em HTML5, CSS3, JavaScript e desenvolvimento web moderno.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 <div class="text-center bg-gray-800/60 border border-white/10 p-4 rounded-xl"><p class="text-xs text-gray-400 mb-1">DATA DE CONCLUSÃO</p><p class="font-bold text-lg text-gray-100" id="completion-date"></p></div>
                 <div class="text-center bg-gray-800/60 border border-white/10 p-4 rounded-xl"><p class="text-xs text-gray-400 mb-1">CARGA HORÁRIA</p><p class="font-bold text-lg text-gray-100">40 horas</p></div>
             </div>
             <div class="signature-line"></div>
-            <div class="text-center mt-2"><p class="font-bold text-gray-800">Deivison Santana</p><p class="text-sm text-gray-500">Fundador — Filantropia DeiviTech</p></div>
-            <div class="mt-8 text-center"><div class="inline-flex items-center gap-2 bg-purple-900/40 px-6 py-3 rounded-full border border-purple-500/40"><i class="fas fa-check-circle text-purple-500"></i><span class="text-sm font-bold text-purple-700">Certificado Gratuito — Conhecimento Livre</span></div></div>
+            <div class="text-center mt-2"><p class="font-bold text-gray-100">Deivison Santana</p><p class="text-sm text-gray-400">Fundador — Filantropia DeiviTech</p></div>
+            <div class="mt-8 text-center"><div class="inline-flex items-center gap-2 bg-purple-900/40 px-6 py-3 rounded-full border border-purple-500/40"><i class="fas fa-check-circle text-purple-500"></i><span class="text-sm font-bold text-purple-300">Certificado Gratuito — Conhecimento Livre</span></div></div>
         </div>
         <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <button onclick="generatePDF()" class="btn-primary text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2"><i class="fas fa-download"></i> Baixar PDF</button>
@@ -63,13 +63,13 @@
                 <li class="flex items-start gap-2"><i class="fas fa-check text-purple-400 mt-1"></i><span>Entre em contato via WhatsApp para validação</span></li>
                 <li class="flex items-start gap-2"><i class="fas fa-check text-purple-400 mt-1"></i><span>Receba seu certificado personalizado — 100% gratuito</span></li>
             </ul>
-            <a href="https://wa.me/5575981231019?text=Olá! Completei os tutoriais e gostaria de meu certificado 🎓" target="_blank" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-gray-200 px-6 py-3 rounded-full font-bold transition-all"><i class="fab fa-whatsapp"></i> Solicitar Certificado</a>
+            <a href="https://wa.me/5575981231019?text=Olá! Completei os tutoriais e gostaria de meu certificado 🎓" target="_blank" class="inline-flex items-center gap-2 btn-primary text-white px-6 py-3 rounded-full font-bold transition-all"><i class="fab fa-whatsapp"></i> Solicitar Certificado</a>
         </div>
         <div class="mt-8 text-center bg-gray-800/30 p-6 rounded-2xl border border-gray-700/30">
             <p class="section-muted mb-2">Dúvidas? Precisa de ajuda?</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center text-sm">
                 <a href="https://wa.me/5575981231019" target="_blank" class="text-purple-400 hover:text-purple-300"><i class="fab fa-whatsapp mr-1"></i> (75) 98123-1019</a>
-                <span class="text-gray-600">|</span>
+                <span class="text-gray-500">|</span>
                 <a href="mailto:deivilsantana@outlook.com" class="text-blue-400 hover:text-blue-300"><i class="fas fa-envelope mr-1"></i> deivilsantana@outlook.com</a>
             </div>
         </div>
@@ -88,15 +88,15 @@
             const doc = new jsPDF();
             doc.setFillColor(15, 23, 42);
             doc.rect(0, 0, 210, 297, 'F');
-            doc.setFillColor(16, 185, 129);
+            doc.setFillColor(160, 107, 255);
             doc.rect(0, 0, 210, 6, 'F');
-            doc.setFillColor(16, 185, 129);
+            doc.setFillColor(160, 107, 255);
             doc.rect(0, 291, 210, 6, 'F');
             doc.setFontSize(28);
             doc.setTextColor(255,255,255);
             doc.text('CERTIFICADO', 105, 35, { align: 'center' });
             doc.setFontSize(16);
-            doc.setTextColor(52, 211, 153);
+            doc.setTextColor(201, 166, 255);
             doc.text('Filantropia DeiviTech', 105, 55, { align: 'center' });
             doc.setFontSize(14);
             doc.setTextColor(200,200,200);
@@ -107,7 +107,7 @@
             doc.setFontSize(14);
             doc.setTextColor(200,200,200);
             doc.text('concluiu com êxito o curso de', 105, 128, { align: 'center' });
-            doc.setTextColor(52, 211, 153);
+            doc.setTextColor(201, 166, 255);
             doc.text(decodeURIComponent(course), 105, 145, { align: 'center' });
             doc.setFontSize(12);
             doc.setTextColor(150,150,150);
