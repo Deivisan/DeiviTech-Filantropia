@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Comunidade — Filantropia DeiviTech</title>
+    <meta name="description" content="Comunidade Filantropia DeiviTech — fale direto no WhatsApp para pedir ajuda, ser voluntário ou propor parceria." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Comunidade — Filantropia DeiviTech" />
+    <meta property="og:description" content="Comunidade Filantropia DeiviTech — fale direto no WhatsApp para pedir ajuda, ser voluntário ou propor parceria." />
+    <meta property="og:url" content="https://deivisan.github.io/DeiviTech-Filantropia/comunidade.html" />
+    <meta property="og:image" content="https://deivisan.github.io/DeiviTech-Filantropia/logo-filantropia.webp" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="canonical" href="https://deivisan.github.io/DeiviTech-Filantropia/comunidade.html" />
+    <link rel="icon" type="image/webp" href="logo-filantropia.webp" />
+    <meta name="theme-color" content="#07070c" />
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
@@ -24,10 +35,6 @@
         .btn-primary:hover { background: linear-gradient(135deg, #c9a6ff, #a06bff); }
         .volunteer-bg { background: linear-gradient(135deg, rgba(251,191,36,0.08), rgba(245,158,11,0.04)); border: 1px solid rgba(251,191,36,0.15); }
         .faith-border { border-left: 3px solid #fbbf24; }
-        .form-input { background: rgba(15,23,42,0.8); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 12px 16px; border-radius: 12px; width: 100%; font-size: 15px; transition: border-color 0.3s ease; outline: none; font-family: inherit; }
-        .form-input:focus { border-color: rgba(160,107,255,0.5); }
-        .form-input::placeholder { color: #64748b; }
-        textarea.form-input { resize: vertical; min-height: 120px; }
     </style>
 </head>
 <body class="bg-gray-950 text-gray-200 antialiased">
@@ -64,26 +71,25 @@
             <div class="glass-card p-8 md:p-10 rounded-3xl">
                 <h2 class="text-3xl font-bold mb-6 section-title">Como Participar</h2>
                 <ul class="space-y-4 section-body">
-                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Grupo de WhatsApp:</strong> Receba dicas, tutoriais e apoio diário</span></li>
+                    <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Contato direto no WhatsApp:</strong> fale com o Deivi para pedir ajuda, tirar dúvidas ou se oferecer como voluntário</span></li>
                     <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Revisão de código:</strong> Envie seu projeto e receba feedback honesto</span></li>
                     <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Mentoria:</strong> Acompanhamento personalizado para iniciantes</span></li>
                     <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Projetos colaborativos:</strong> Contribua com projetos open source</span></li>
                     <li class="flex items-start gap-3"><i class="fas fa-check-circle text-purple-400 mt-1"></i><span><strong class="text-gray-200">Compartilhe conhecimento:</strong> Ensine o que aprendeu</span></li>
                 </ul>
                 <div class="mt-8">
-                    <a href="https://wa.me/5575981231019?text=Olá! Quero entrar no grupo da comunidade 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 w-full justify-center"><i class="fab fa-whatsapp"></i> Entrar no Grupo</a>
+                    <a href="https://wa.me/5575981231019?text=Olá! Quero participar da comunidade 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold inline-flex items-center gap-2 w-full justify-center"><i class="fab fa-whatsapp"></i> Chamar no WhatsApp</a>
                 </div>
             </div>
             <div class="volunteer-bg p-8 md:p-10 rounded-3xl">
                 <h2 class="text-3xl font-bold mb-6 section-title">Ajuda para Obras Sociais</h2>
-                <p class="section-muted mb-6">Se você está organizando uma ação social, projeto comunitário ou precisa de suporte técnico — preencha o formulário abaixo.</p>
-                <form id="ajuda-form" class="space-y-4" onsubmit="handleSubmit(event)">
-                    <div><label class="block text-sm font-medium text-gray-300 mb-1">Seu Nome</label><input type="text" class="form-input" placeholder="Como posso te chamar?" required></div>
-                    <div><label class="block text-sm font-medium text-gray-300 mb-1">Tipo de Ajuda</label><select class="form-input" required><option value="">Selecione...</option><option value="tecnica">Suporte Técnico</option><option value="voluntariado">Voluntariado</option><option value="parceria">Proposta de Parceria</option><option value="doacao">Doação de Equipamentos</option><option value="outro">Outro</option></select></div>
-                    <div><label class="block text-sm font-medium text-gray-300 mb-1">Descrição</label><textarea class="form-input" placeholder="Conte brevemente o que você precisa..." required></textarea></div>
-                    <div><label class="block text-sm font-medium text-gray-300 mb-1">WhatsApp</label><input type="tel" class="form-input" placeholder="(75) 9XXXX-XXXX" required></div>
-                    <button type="submit" class="btn-primary text-white px-8 py-4 rounded-full font-bold w-full inline-flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> Enviar Solicitação</button>
-                </form>
+                <p class="section-muted mb-6">Se você está organizando uma ação social, projeto comunitário ou precisa de suporte técnico — fale direto no WhatsApp. Não há formulário: sua mensagem chega direto ao Deivi.</p>
+                <div class="space-y-4">
+                    <a href="https://wa.me/5575981231019?text=Olá! Preciso de suporte técnico 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold w-full inline-flex items-center justify-center gap-2"><i class="fas fa-laptop"></i> Pedir Suporte Técnico</a>
+                    <a href="https://wa.me/5575981231019?text=Olá! Quero ser voluntário na Filantropia DeiviTech 🙌" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold w-full inline-flex items-center justify-center gap-2"><i class="fas fa-hands-helping"></i> Quero Ser Voluntário</a>
+                    <a href="https://wa.me/5575981231019?text=Olá! Gostaria de propor uma parceria 🙏" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full font-bold w-full inline-flex items-center justify-center gap-2"><i class="fas fa-handshake"></i> Propor Parceria</a>
+                    <p class="text-sm section-muted text-center">WhatsApp: (75) 98123-1019 — ou <a href="mailto:deivilsantana@outlook.com" class="text-blue-400">deivilsantana@outlook.com</a></p>
+                </div>
             </div>
         </div>
     </div>
@@ -123,16 +129,9 @@
             <div><h4 class="font-bold text-gray-300 mb-4">Links</h4><ul class="space-y-2 text-sm section-muted"><li><a href="index.html" class="hover:text-purple-400 transition-colors">Início</a></li><li><a href="projetos.html" class="hover:text-purple-400 transition-colors">Projetos</a></li><li><a href="tutoriais.html" class="hover:text-purple-400 transition-colors">Tutoriais</a></li><li><a href="parcerias.html" class="hover:text-purple-400 transition-colors">Parcerias</a></li><li><a href="comunidade.html" class="hover:text-purple-400 transition-colors">Comunidade</a></li></ul></div>
             <div><h4 class="font-bold text-gray-300 mb-4">Contato</h4><ul class="space-y-3 text-sm"><li><a href="https://wa.me/5575981231019" target="_blank" class="flex items-center gap-2 section-muted hover:text-purple-400"><i class="fab fa-whatsapp text-purple-500"></i> (75) 98123-1019</a></li><li><a href="mailto:deivilsantana@outlook.com" class="flex items-center gap-2 section-muted hover:text-blue-400"><i class="fas fa-envelope text-blue-500"></i> deivilsantana@outlook.com</a></li></ul></div>
         </div>
-        <div class="border-t border-gray-800 pt-8 text-center"><p class="section-muted text-sm">© 2025 Filantropia DeiviTech — <span class="text-yellow-400 font-semibold">propósito com integridade</span></p></div>
+        <div class="border-t border-gray-800 pt-8 text-center"><p class="section-muted text-sm">© 2026 Filantropia DeiviTech — <span class="text-yellow-400 font-semibold">propósito com integridade</span></p></div>
     </div>
 </footer>
-<script>
-function handleSubmit(e) {
-    e.preventDefault();
-    alert('Obrigado! Entraremos em contato pelo WhatsApp em breve.');
-    e.target.reset();
-}
-</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a5cfb46669634eea91d14b42590d65da"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
