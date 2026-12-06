@@ -1,4 +1,4 @@
-# 🤝 Filantropia DeiviTech
+# Filantropia DeiviTech
 
 **Conhecimento livre, tecnologia com propósito e fé em ação.**
 
@@ -6,61 +6,61 @@ Site institucional dedicado a projetos de responsabilidade social, ações filan
 
 ---
 
-## 🌟 Sobre o Projeto
+## Sobre o Projeto
 
 O projeto Filantropia DeiviTech é uma plataforma 100% gratuita que oferece:
 
-- **Tutoriais gratuitos** de HTML, CSS, JavaScript e Python
-- **Projetos open source** disponíveis para estudo e contribuição
-- **Certificados gratuitos** de conclusão
+- **Tutoriais gratuitos** de HTML, CSS, JavaScript e Python (em breve — peça o material no WhatsApp)
+- **Projetos open source** disponíveis para estudo e contribuição (5 projetos nesta página)
+- **Certificados gratuitos** de conclusão (somente após validação via WhatsApp — sem geração automática)
 - **Voluntariado em informática** para quem precisa
 - **Apoio a obras sociais** — ONGs, igrejas e projetos comunitários
-- **Parcerias sociais** com organizações que compartilham nossa visão
+- **Buscando parcerias sociais** com organizações que compartilham nossa visão (nenhum parceiro publicado até o momento)
 
 > *"De graça recebestes, de graça dai."* — **Mateus 10:8**
 
 ---
 
-## 🌐 Acesso
+## Acesso
 
 - **Site:** [https://deivisan.github.io/DeiviTech-Filantropia/](https://deivisan.github.io/DeiviTech-Filantropia/)
-- **Domínio personalizado:** [deivi.tech/filantropia](https://deivi.tech/filantropia)
-- **Certificados:** [certificado.html](certificado.html)
+- **Domínio personalizado:** [deivi.tech/filantropia](https://deivi.tech/filantropia) (migração pendente — hoje o site vive no GitHub Pages)
+- **Certificados:** [certificado.html](certificado.html) (modelo — válido só após verificação via WhatsApp)
 
 ---
 
-## 📂 Páginas
+## Páginas
 
 | Página | Descrição |
 |--------|-----------|
 | `index.html` | Homepage com missão cristã, voluntariado e contato |
-| `projetos.html` | Showcase de projetos open source |
-| `tutoriais.html` | Centro de aprendizado com tutoriais gratuitos |
-| `parcerias.html` | Parcerias com ONGs, igrejas e projetos sociais |
-| `comunidade.html` | Comunidade, voluntariado e ajuda para obras sociais |
-| `certificado.html` | Certificado de conclusão personalizável |
+| `projetos.html` | Showcase de 5 projetos open source |
+| `tutoriais.html` | Centro de aprendizado — tutoriais em breve, peça o material no WhatsApp |
+| `parcerias.html` | Buscando parcerias com ONGs, igrejas e projetos sociais |
+| `comunidade.html` | Comunidade — contato direto via WhatsApp (sem formulário) |
+| `certificado.html` | Modelo de certificado — válido só após verificação via WhatsApp |
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Design:** Tailwind CSS (CDN), Font Awesome
 - **Design:** Layout responsivo, acessível, moderno
-- **Deploy:** GitHub Pages via Caddy reverse proxy (Docker)
-- **SSL:** HTTPS automático via Caddy
+- **Deploy:** GitHub Pages estático (branch `main`, sem build)
+- **SSL:** HTTPS automático via GitHub Pages
+- **Analytics:** Cloudflare Web Analytics (beacon nas 6 páginas)
 
 ---
 
-## 💙 Impacto Social
+## Impacto Social
 
-### Métricas GitHub
-- **Repositórios Open Source:** 10+ públicos
-- **Stars:** 1+
+### Projetos
+- **Projetos open source nesta página:** 5
 - **Código disponível globalmente**
 
 ### Serviços Gratuitos Oferecidos
-- Formatação e manutenção de computadores
+- Formatação e manutenção de computadores para famílias de baixa renda
 - Criação de sites para ONGs e igrejas
 - Consultoria técnica para projetos sociais
 - Aulas de informática para comunidades
@@ -68,7 +68,7 @@ O projeto Filantropia DeiviTech é uma plataforma 100% gratuita que oferece:
 
 ---
 
-## 🙏 Princípios Cristãos
+## Princípios Cristãos
 
 Nosso trabalho é guiado pela fé e pelos ensinamentos de Cristo:
 
@@ -80,25 +80,25 @@ Nosso trabalho é guiado pela fé e pelos ensinamentos de Cristo:
 
 ---
 
-## 📞 Contato
+## Contato
 
-### 💬 WhatsApp
+### WhatsApp
 **(75) 98123-1019**
 - [Clique para conversar](https://wa.me/5575981231019)
 
-### 📧 Email
+### Email
 **deivilsantana@outlook.com**
 - Respondo todas as mensagens com carinho
 
-### 🐙 GitHub
+### GitHub
 [github.com/deivisan](https://github.com/deivisan)
 
-### 💼 LinkedIn
-[Deivison Santana](https://br.linkedin.com/in/deivison-santana-4690b81b0)
+### LinkedIn
+[Deivison Santana](https://linkedin.com/in/deivisonlsantana)
 
 ---
 
-## 🤝 Como Participar
+## Como Participar
 
 ### Precisa de ajuda?
 Mande uma mensagem no WhatsApp ou email. Estou aqui para ajudar gratuitamente.
@@ -111,7 +111,7 @@ Entre em contato — vamos conversar e encontrar a melhor forma de colaborar.
 
 ---
 
-## 📜 Licença
+## Licença
 
 Todo o conteúdo deste projeto é disponibilizado gratuitamente para uso, estudo e distribuição.
 
@@ -119,7 +119,7 @@ Todo o conteúdo deste projeto é disponibilizado gratuitamente para uso, estudo
 
 ---
 
-## 💙 Apoie o Projeto
+## Apoie o Projeto
 
 Se este trabalho tocou sua vida ou ajudou você ou alguém que você conhece, considere:
 
